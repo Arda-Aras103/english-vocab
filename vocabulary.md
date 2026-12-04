@@ -1,6 +1,6 @@
 # İngilizce Kelime Sözlüğü
 
-> Toplam **1950** benzersiz kelime · Alfabetik sıralı · Hızlı arama için `apps/vocab.html`
+> Toplam **1989** benzersiz kelime · Alfabetik sıralı · Hızlı arama için `apps/vocab.html`
 
 ## aborting
 - **Okunuş:** /əˈbɔːtɪŋ/
@@ -565,6 +565,23 @@
 
 ---
 
+## adversity
+- **Okunuş:** /ədˈvɜː.sə.ti/ (UK), /ədˈvɝː.sə.ti/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** zorluk, sıkıntı, felaket, terslik (*overcome adversity* — zorlukların üstesinden gelmek)
+
+### Kalıplar
+- **in the face of adversity:** zorluklar karşısında
+- **triumph over adversity:** sıkıntılara galip gelmek
+
+### Örnek
+> Their teamwork grew even stronger in the face of severe financial adversity.
+> (Ekip çalışmaları ağır mali zorluklar karşısında daha da güçlendi.)
+
+---
+
 ## advertised
 - **Okunuş:** /ˈædvətaɪzd/
 - **Tür:** sıfat / fiil (3. hâli)
@@ -918,6 +935,23 @@
 
 ---
 
+## altruism
+- **Okunuş:** /ˈæl.tru.ɪ.zəm/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** özgecilik, diğerkâmlık, başkalarının iyiliğini kendi çıkarının üstünde tutma (*pure altruism* — saf özgecilik)
+
+### Kalıplar
+- **act of altruism:** özgecil davranış
+- **effective altruism:** etkili özgecilik
+
+### Örnek
+> Her decision to volunteer every weekend was driven by genuine altruism.
+> (Her hafta sonu gönüllü olma kararı samimi bir özgecilikten kaynaklanıyordu.)
+
+---
+
 ## ambiguity
 - **Okunuş:** /ˌæmbɪˈɡjuːəti/
 - **Tür:** isim
@@ -947,6 +981,23 @@
 ### Örnek
 > The contractual clause was so ambiguous that both legal teams interpreted it completely differently.
 > (Sözleşme maddesi o kadar muğlak ve belirsizdi ki her iki tarafın hukuk ekibi de maddeyi tamamen farklı yorumladı.)
+
+---
+
+## ambition
+- **Okunuş:** /æmˈbɪʃ.ən/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** hırs, azim, büyük hedef ve amaç (*lifelong ambition* — ömür boyu süren hedef)
+
+### Kalıplar
+- **achieve / fulfill an ambition:** bir hedefi gerçekleştirmek
+- **burning ambition:** yakıcı / büyük hırs
+
+### Örnek
+> His main ambition is to design reliable distributed systems at global scale.
+> (En büyük hedefi, küresel ölçekte güvenilir dağıtık sistemler tasarlamaktır.)
 
 ---
 
@@ -1258,6 +1309,23 @@
 
 ---
 
+## apathy
+- **Okunuş:** /ˈæp.ə.θi/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** ilgisizlik, kayıtsızlık, umursamazlık (*voter apathy* — seçmen ilgisizliği)
+
+### Kalıplar
+- **widespread apathy:** yaygın ilgisizlik
+- **sink into apathy:** kayıtsızlığa sürüklenmek
+
+### Örnek
+> Low turnout in the campus election reflected growing apathy among students.
+> (Kampüs seçimindeki düşük katılım, öğrenciler arasında artan ilgisizliği yansıtıyordu.)
+
+---
+
 ## apparatus
 - **Okunuş:** /ˌæp.əˈreɪ.təs/ /ˌæp.əˈræt.əs/
 - **Tür:** isim
@@ -1507,6 +1575,23 @@
 ### Örnek
 > The sparks formed glowing arcs of light in the dark.
 > (Kıvılcımlar karanlıkta parlayan ışık yayları oluşturdu.)
+
+---
+
+## ardor
+- **Okunuş:** /ˈɑː.dər/ (UK), /ˈɑːr.dɚ/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** tutku, şevk, hararet, coşku (*revolutionary ardor* — devrimci coşku)
+
+### Kalıplar
+- **cool someone's ardor:** birinin hevesini / tutkusunu soğutmak
+- **with great ardor:** büyük bir şevkle
+
+### Örnek
+> Not even the pouring rain could dampen the crowd's ardor during the concert.
+> (Sağanak yağmur bile konser sırasında kalabalığın coşkusunu söndüremedi.)
 
 ---
 
@@ -2029,6 +2114,24 @@
 
 ---
 
+## audacity
+- **Okunuş:** /ɔːˈdæs.ə.ti/ (UK), /ɑːˈdæs.ə.ti/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** cüret, gözü peklik (*bold audacity* — cesur gözü peklik)
+- **İsim:** pervasızlık, küstahlık (*have the audacity to lie* — yalan söyleme cüretini göstermek)
+
+### Kalıplar
+- **have the audacity to:** ... yapma cüretini göstermek
+- **sheer audacity:** katıksız cüret / küstahlık
+
+### Örnek
+> He had the audacity to take credit for the work his teammate had completed.
+> (Takım arkadaşının tamamladığı işi sahiplenme cüretini gösterdi.)
+
+---
+
 ## audits
 - **Okunuş:** /ˈɔːdɪts/
 - **Tür:** isim (çoğul) / fiil
@@ -2466,6 +2569,23 @@
 
 ---
 
+## benevolence
+- **Okunuş:** /bəˈnev.əl.əns/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** iyilikseverlik, hayırseverlik, iyi niyetlilik (*act of benevolence* — iyilikseverlik örneği)
+
+### Kalıplar
+- **out of benevolence:** iyilikseverlikten dolayı
+- **spirit of benevolence:** hayırseverlik ruhu
+
+### Örnek
+> The foundation was established out of pure benevolence to fund rural schools.
+> (Vakıf, kırsaldaki okullara destek olmak için saf bir hayırseverlikle kuruldu.)
+
+---
+
 ## bereft
 - **Okunuş:** /bɪˈreft/
 - **Tür:** sıfat
@@ -2696,6 +2816,25 @@
 ### Örnek
 > A fallen tree severed the regional high-voltage transmission lines, triggering an eight-hour suburban blackout.
 > (Devrilen bir ağaç bölgesel yüksek gerilim iletim hatlarını kopararak sekiz saatlik bir banliyö elektrik kesintisine yol açtı.)
+
+---
+
+## blanket
+- **Okunuş:** /ˈblæŋ.kɪt/
+- **Tür:** isim / fiil / sıfat
+
+### Anlamlar
+- **İsim:** battaniye, yorgan, örtü (*wool blanket* — yün battaniye)
+- **Fiil:** örtmek, kaplamak (*snow blanketed the valley* — kar vadiyi kapladı)
+- **Sıfat:** genel, kapsamlı, istisnasız (*blanket ban* — genel yasak)
+
+### Kalıplar
+- **blanket statement:** genelleme, kapsamlı ifade
+- **wet blanket:** oyunbozan, keyif kaçıran kimse
+
+### Örnek
+> Thick fog blanketed the coastal highway shortly after midnight.
+> (Gece yarısından kısa süre sonra yoğun sis sahil otoyolunu kapladı.)
 
 ---
 
@@ -3482,6 +3621,23 @@
 ### Örnek
 > The bird escaped from its cage.
 > (Kuş kafesinden kaçtı.)
+
+---
+
+## candor
+- **Okunuş:** /ˈkæn.dər/ (UK), /ˈkæn.dɚ/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** içtenlik, açık sözlülük, samimiyet (*speak with candor* — açık sözlülükle konuşmak)
+
+### Kalıplar
+- **refreshing candor:** ferahlatıcı açık sözlülük
+- **in all candor:** tüm samimiyetimle, açıkçası
+
+### Örnek
+> Everyone appreciated her candor when she admitted the prototype was not ready.
+> (Prototipin hazır olmadığını kabul ederkenki açık sözlülüğünü herkes takdir etti.)
 
 ---
 
@@ -4745,6 +4901,23 @@
 
 ---
 
+## compassion
+- **Okunuş:** /kəmˈpæʃ.ən/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** şefkat, merhamet, acıma (*deep compassion* — derin şefkat)
+
+### Kalıplar
+- **show compassion:** şefkat / merhamet göstermek
+- **out of compassion:** merhametten dolayı
+
+### Örnek
+> Good healthcare depends on both clinical expertise and genuine compassion.
+> (İyi bir sağlık hizmeti hem klinik uzmanlığa hem de samimi şefkate dayanır.)
+
+---
+
 ## compatibility
 - **Okunuş:** /kəmˌpætəˈbɪləti/
 - **Tür:** isim
@@ -5336,6 +5509,24 @@
 ### Örnek
 > The final conclusion of the report surprised all board members.
 > (Raporun nihai sonucu tüm yönetim kurulu üyelerini şaşırttı.)
+
+---
+
+## concord
+- **Okunuş:** /ˈkɒŋ.kɔːd/ (UK), /ˈkɑːŋ.kɔːrd/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** uyum, fikir birliği, ahenk (*live in concord* — uyum içinde yaşamak)
+- **İsim:** resmi antlaşma, uzlaşma (*regional concord* — bölgesel uzlaşma)
+
+### Kalıplar
+- **in concord with:** ... ile uyum içinde
+- **social concord:** toplumsal uyum
+
+### Örnek
+> The neighboring towns lived in peace and concord for over a century.
+> (Komşu kasabalar bir yüzyılı aşkın süre barış ve uyum içinde yaşadı.)
 
 ---
 
@@ -6499,6 +6690,24 @@
 
 ---
 
+## conviction
+- **Okunuş:** /kənˈvɪk.ʃən/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** sarsılmaz inanç, kanaat (*deep conviction* — derin kanaat)
+- **İsim:** mahkûmiyet, suçlu bulunma (*criminal conviction* — ceza mahkûmiyeti)
+
+### Kalıplar
+- **carry conviction:** inandırıcı olmak
+- **speak with conviction:** kendinden emin / inançla konuşmak
+
+### Örnek
+> She spoke with such conviction that the committee approved her proposal immediately.
+> (Öyle bir inançla konuştu ki komite önerisini derhal onayladı.)
+
+---
+
 ## convince
 - **Okunuş:** /kənˈvɪns/
 - **Tür:** fiil
@@ -7536,6 +7745,23 @@
 ### Örnek
 > The old building was officially inspected and deemed completely unsafe for residential habitation.
 > (Eski bina resmi olarak denetlendi ve konut olarak yaşamak için tamamen güvensiz kabul edildi/sayıldı.)
+
+---
+
+## deference
+- **Okunuş:** /ˈdef.ər.əns/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** saygı gösterme, hürmet, boyun eğme (*treat elders with deference* — büyüklere hürmetle davranmak)
+
+### Kalıplar
+- **in deference to:** ...-e saygıdan dolayı, ...-in hatırına
+- **show deference:** saygı / hürmet göstermek
+
+### Örnek
+> She spoke quietly in deference to the solemn atmosphere of the ceremony.
+> (Törenin ciddi atmosferine duyduğu saygıdan dolayı alçak sesle konuştu.)
 
 ---
 
@@ -8909,6 +9135,24 @@
 
 ---
 
+## dissent
+- **Okunuş:** /dɪˈsent/
+- **Tür:** isim / fiil
+
+### Anlamlar
+- **İsim:** muhalefet, görüş ayrılığı, karşı çıkma (*political dissent* — siyasi muhalefet)
+- **Fiil:** karşı çıkmak, farklı görüşte olmak (*dissent from the majority* — çoğunluğun görüşüne katılmamak)
+
+### Kalıplar
+- **voice dissent:** itirazını / muhalefetini dile getirmek
+- **dissenting opinion:** karşı oy, muhalefet şerhi
+
+### Örnek
+> Two board members voiced their dissent regarding the sudden restructuring plan.
+> (İki yönetim kurulu üyesi ani yeniden yapılanma planına yönelik görüş ayrılıklarını dile getirdi.)
+
+---
+
 ## dissident
 - **Okunuş:** /ˈdɪs.ɪ.dənt/
 - **Tür:** isim / sıfat
@@ -9631,6 +9875,23 @@
 
 ---
 
+## ecstasy
+- **Okunuş:** /ˈek.stə.si/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** vecd, coşku, kendinden geçme, aşırı mutluluk (*pure ecstasy* — saf coşku / mutluluk)
+
+### Kalıplar
+- **in ecstasy:** kendinden geçmiş / aşırı mutlu hâlde
+- **go into ecstasies over:** ... karşısında mest olmak
+
+### Örnek
+> The fans were in pure ecstasy after the winning goal in the final minute.
+> (Taraftarlar son dakikada gelen galibiyet golünün ardından coşkudan kendinden geçti.)
+
+---
+
 ## effulgent
 - **Okunuş:** /ɪˈfʌldʒənt/
 - **Tür:** sıfat
@@ -9759,6 +10020,23 @@
 ### Örnek
 > An ellipsis indicates that words have been omitted from the quote.
 > (Üç nokta işareti, alıntıdan bazı sözcüklerin çıkarıldığını gösterir.)
+
+---
+
+## eloquence
+- **Okunuş:** /ˈel.ə.kwəns/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** belagat, hitabet gücü, etkili ve akıcı konuşma sanatı (*speak with eloquence* — belagatle konuşmak)
+
+### Kalıplar
+- **quiet eloquence:** sade ama etkileyici anlatım
+- **display eloquence:** hitabet gücü sergilemek
+
+### Örnek
+> His eloquence during the debate convinced even the most skeptical listeners.
+> (Tartışma sırasındaki hitabet gücü en şüpheci dinleyicileri bile ikna etti.)
 
 ---
 
@@ -10314,6 +10592,23 @@
 
 ---
 
+## enthusiasm
+- **Okunuş:** /ɪnˈθjuː.zi.æz.əm/ (UK), /ɪnˈθuː.zi.æz.əm/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** coşku, heves, şevk (*greet with enthusiasm* — coşkuyla karşılamak)
+
+### Kalıplar
+- **full of enthusiasm:** hevesle / coşkuyla dolu
+- **dampen someone's enthusiasm:** birinin hevesini kırmak
+
+### Örnek
+> The students approached the new robotics project with remarkable enthusiasm.
+> (Öğrenciler yeni robotik projesine dikkat çekici bir coşkuyla yaklaştılar.)
+
+---
+
 ## enthusiastic
 - **Okunuş:** /ɪnˌθjuːziˈæstɪk/
 - **Tür:** sıfat
@@ -10483,6 +10778,23 @@
 ### Örnek
 > Her remarkable ability to speak seven languages fluently was the envy of all her diplomatic colleagues.
 > (Yedi dili akıcı bir şekilde konuşabilme konusundaki olağanüstü yeteneği, tüm diplomat meslektaşlarının gıpta ve imrenme kaynağıydı.)
+
+---
+
+## equanimity
+- **Okunuş:** /ˌek.wəˈnɪm.ə.ti/ (UK), /ˌiː.kwəˈnɪm.ə.ti/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** soğukkanlılık, sükunet, ruhsal denge (*face crisis with equanimity* — krizi soğukkanlılıkla karşılamak)
+
+### Kalıplar
+- **accept with equanimity:** sükunetle kabullenmek
+- **maintain one's equanimity:** soğukkanlılığını korumak
+
+### Örnek
+> Despite the unexpected setback, she maintained her equanimity and reorganized the schedule.
+> (Beklenmedik aksaklığa rağmen soğukkanlılığını korudu ve programı yeniden düzenledi.)
 
 ---
 
@@ -10786,6 +11098,23 @@
 ### Örnek
 > Through decades of resolving diplomatic crises, the statesman emerged as an ever-wiser leader of his nation.
 > (Onlarca yıl süren diplomatik krizleri çözerek devlet adamı, ulusunun gittikçe daha bilge bir lideri haline geldi.)
+
+---
+
+## everlasting
+- **Okunuş:** /ˌev.əˈlɑː.stɪŋ/ (UK), /ˌev.ɚˈlæs.tɪŋ/ (US)
+- **Tür:** sıfat
+
+### Anlamlar
+- **Sıfat:** sonsuz, ebedi, kalıcı, bitmeyen (*everlasting peace* — ebedi barış)
+
+### Kalıplar
+- **everlasting gratitude:** sonsuz minnettarlık
+- **everlasting fame:** kalıcı şöhret
+
+### Örnek
+> The classic novel left an everlasting impression on generations of readers.
+> (Klasik roman, kuşaklar boyu okurlar üzerinde kalıcı bir iz bıraktı.)
 
 ---
 
@@ -11636,6 +11965,23 @@
 
 ---
 
+## fame
+- **Okunuş:** /feɪm/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** şöhret, ün, nam (*rise to fame* — şöhrete kavuşmak)
+
+### Kalıplar
+- **claim to fame:** ün kaynağı, tanınma sebebi
+- **hall of fame:** şöhretler müzesi / onur listesi
+
+### Örnek
+> Sudden internet fame brought both exciting opportunities and unwanted scrutiny.
+> (Ani internet şöhreti hem heyecan verici fırsatlar hem de istenmeyen bir ilgi getirdi.)
+
+---
+
 ## fanciful
 - **Okunuş:** /ˈfæn.sɪ.fəl/
 - **Tür:** sıfat
@@ -11893,6 +12239,24 @@
 ### Örnek
 > The characters in this movie are entirely fictitious and bear no resemblance to real people.
 > (Bu filmdeki karakterler tamamen kurgusaldır ve gerçek kişilerle hiçbir benzerlik taşımaz.)
+
+---
+
+## fidelity
+- **Okunuş:** /fɪˈdel.ə.ti/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** sadakat, bağlılık (*marital fidelity* — evlilikte sadakat)
+- **İsim:** aslına uygunluk, doğruluk, yüksek ses/görüntü kalitesi (*high-fidelity audio* — aslına sadık / yüksek kaliteli ses)
+
+### Kalıplar
+- **high fidelity (hi-fi):** yüksek doğruluklu / kaliteli ses
+- **fidelity to detail:** ayrıntılara sadakat
+
+### Örnek
+> The restoration team worked carefully to preserve historical fidelity in every room.
+> (Restorasyon ekibi her odada tarihsel aslına uygunluğu korumak için titizlikle çalıştı.)
 
 ---
 
@@ -12478,6 +12842,23 @@
 ### Örnek
 > They paced back and forth across the waiting room in high anxiety.
 > (Büyük bir endişeyle bekleme odasında ileri geri volta attılar.)
+
+---
+
+## fortitude
+- **Okunuş:** /ˈfɔː.tɪ.tjuːd/ (UK), /ˈfɔːr.tə.tuːd/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** metanet, dayanıklılık, zorluklara karşı manevi güç (*mental fortitude* — zihinsel metanet)
+
+### Kalıplar
+- **show great fortitude:** büyük metanet göstermek
+- **endure with fortitude:** metanetle katlanmak
+
+### Örnek
+> Recovering from the injury required immense physical patience and emotional fortitude.
+> (Sakatlıktan kurtulmak muazzam bir fiziksel sabır ve duygusal metanet gerektirdi.)
 
 ---
 
@@ -13073,6 +13454,24 @@
 
 ---
 
+## generosity
+- **Okunuş:** /ˌdʒen.əˈrɒs.ə.ti/ (UK), /ˌdʒen.əˈrɑː.sə.ti/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** cömertlik, eli açıklık (*act of generosity* — cömertlik örneği)
+- **İsim:** gönlü genişlik, hoşgörü (*generosity of spirit* — ruh cömertliği)
+
+### Kalıplar
+- **out of generosity:** cömertlikten dolayı
+- **generosity of spirit:** gönül genişliği
+
+### Örnek
+> Thanks to the community's generosity, the shelter collected enough supplies for winter.
+> (Topluluğun cömertliği sayesinde barınak kış için yeterli malzeme topladı.)
+
+---
+
 ## gentle
 - **Okunuş:** /ˈdʒentl/
 - **Tür:** sıfat
@@ -13429,6 +13828,25 @@
 
 ---
 
+## grace
+- **Okunuş:** /ɡreɪs/
+- **Tür:** isim / fiil
+
+### Anlamlar
+- **İsim:** zarafet, incelik (*move with grace* — zarafetle hareket etmek)
+- **İsim:** lütuf, bağışlama, tanınan ek süre (*grace period* — ek süre / hoşgörü süresi)
+- **Fiil:** onurlandırmak, süslemek (*grace the stage* — sahneyi onurlandırmak)
+
+### Kalıplar
+- **grace period:** ek süre, mühlet
+- **fall from grace:** gözden düşmek
+
+### Örnek
+> She handled the tough interview questions with remarkable poise and grace.
+> (Zor mülakat sorularını dikkat çekici bir soğukkanlılık ve zarafetle karşıladı.)
+
+---
+
 ## gradient
 - **Okunuş:** /ˈɡreɪdiənt/
 - **Tür:** isim
@@ -13575,6 +13993,23 @@
 ### Örnek
 > It took several collaborative workshops for the junior engineers to develop a solid grasp of microservice patterns.
 > (Genç mühendislerin mikroservis kalıpları konusunda sağlam bir kavrayış ve hakimiyet geliştirmesi birkaç ortak çalışma atölyesi sürdü.)
+
+---
+
+## gratitude
+- **Okunuş:** /ˈɡræt.ɪ.tjuːd/ (UK), /ˈɡræt̬.ə.tuːd/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** şükran, minnettarlık (*deep gratitude* — derin minnettarlık)
+
+### Kalıplar
+- **express gratitude:** minnettarlığını ifade etmek
+- **owe a debt of gratitude:** minnet borçlu olmak
+
+### Örnek
+> I would like to express my sincere gratitude to everyone who supported the event.
+> (Etkinliği destekleyen herkese içten minnettarlığımı ifade etmek isterim.)
 
 ---
 
@@ -14050,6 +14485,23 @@
 
 ---
 
+## honesty
+- **Okunuş:** /ˈɒn.ə.sti/ (UK), /ˈɑː.nə.sti/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** dürüstlük, doğruluk, samimiyet (*brutal honesty* — acımasız dürüstlük)
+
+### Kalıplar
+- **in all honesty:** açıkçası, dürüst olmak gerekirse
+- **honesty is the best policy:** dürüstlük en iyi politikadır
+
+### Örnek
+> In all honesty, the project needs another week of testing before release.
+> (Dürüst olmak gerekirse, projenin yayınlanmadan önce bir haftalık daha teste ihtiyacı var.)
+
+---
+
 ## honeyed
 - **Okunuş:** —
 - **Tür:** sıfat
@@ -14139,6 +14591,23 @@
 ### Örnek
 > Despite his massive global fame, the scientist remained a very humble man.
 > (Muazzam küresel şöhretine rağmen bilim insanı çok alçakgönüllü bir adam olarak kaldı.)
+
+---
+
+## humility
+- **Okunuş:** /hjuːˈmɪl.ə.ti/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** alçakgönüllülük, tevazu (*accept praise with humility* — övgüyü tevazuyla kabul etmek)
+
+### Kalıplar
+- **intellectual humility:** entelektüel tevazu
+- **with humility:** alçakgönüllülükle
+
+### Örnek
+> Even after winning the prestigious award, the scientist spoke with genuine humility.
+> (Prestijli ödülü kazandıktan sonra bile bilim insanı samimi bir tevazuyla konuştu.)
 
 ---
 
@@ -16668,6 +17137,41 @@
 
 ---
 
+## journey
+- **Okunuş:** /ˈdʒɜː.ni/ (UK), /ˈdʒɝː.ni/ (US)
+- **Tür:** isim / fiil
+
+### Anlamlar
+- **İsim:** yolculuk, seyahat, süreç (*long journey* — uzun yolculuk)
+- **Fiil:** yolculuk etmek, seyahat etmek (*journey across the desert* — çöl boyunca yolculuk etmek)
+
+### Kalıplar
+- **safe journey:** iyi yolculuklar
+- **embark on a journey:** bir yolculuğa / sürece çıkmak
+
+### Örnek
+> Learning a new language is a rewarding journey that takes steady daily practice.
+> (Yeni bir dil öğrenmek, düzenli günlük pratik gerektiren ödüllendirici bir yolculuktur.)
+
+---
+
+## joy
+- **Okunuş:** /dʒɔɪ/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** neşe, sevinç, mutluluk (*tears of joy* — sevinç gözyaşları)
+
+### Kalıplar
+- **bundle of joy:** neşe kaynağı (genellikle bebekler için)
+- **jump for joy:** sevinçten havalara uçmak
+
+### Örnek
+> Hearing the acceptance news filled the entire family with immense joy.
+> (Kabul haberini duymak tüm aileyi büyük bir sevinçle doldurdu.)
+
+---
+
 ## jukeboxes
 - **Okunuş:** /ˈdʒuːkbɒksɪz/
 - **Tür:** isim (çoğul)
@@ -16979,6 +17483,23 @@
 
 ---
 
+## laughter
+- **Okunuş:** /ˈlɑːf.tər/ (UK), /ˈlæf.tɚ/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** gülme, kahkaha (*burst into laughter* — kahkahaya boğulmak)
+
+### Kalıplar
+- **burst into laughter:** kahkahalara boğulmak
+- **roar with laughter:** katıla katıla gülmek
+
+### Örnek
+> The room echoed with warm laughter as old friends traded childhood stories.
+> (Eski dostlar çocukluk anılarını paylaşırken oda sıcak kahkahalarla yankılandı.)
+
+---
+
 ## lay out
 - **Okunuş:** /leɪ aʊt/
 - **Tür:** deyimsel fiil (phrasal verb)
@@ -17240,6 +17761,24 @@
 ### Örnek
 > Maglev bullet trains travel at incredible speeds by levitating above the tracks.
 > (Maglev hızlı trenleri rayların üzerinde havada durarak inanılmaz hızlarda seyahat eder.)
+
+---
+
+## liberty
+- **Okunuş:** /ˈlɪb.ə.ti/ (UK), /ˈlɪb.ɚ.t̬i/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** özgürlük, hürriyet (*civil liberties* — medeni özgürlükler)
+- **İsim:** serbestlik, izin (*at liberty to speak* — konuşmakta serbest)
+
+### Kalıplar
+- **take the liberty of:** ... yapma serbestliğini göstermek / cüret etmek
+- **at liberty:** serbest, özgür
+
+### Örnek
+> Freedom of the press is widely regarded as a cornerstone of civil liberty.
+> (Basın özgürlüğü, medeni hürriyetin temel taşlarından biri olarak kabul edilir.)
 
 ---
 
@@ -20611,6 +21150,23 @@
 ### Örnek
 > Outdated stereotypes were inadvertently perpetuated by flawed algorithmic training sets.
 > (Eski basmakalıp yargılar, kusurlu algoritmik eğitim veri setleri nedeniyle istemeden de olsa sürdürüldü.)
+
+---
+
+## perseverance
+- **Okunuş:** /ˌpɜː.sɪˈvɪə.rəns/ (UK), /ˌpɝː.səˈvɪr.əns/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** azim, sebat, kararlılıkla sürdürme (*quiet perseverance* — sessiz sebat)
+
+### Kalıplar
+- **through sheer perseverance:** salt azim sayesinde
+- **reward perseverance:** sebatı ödüllendirmek
+
+### Örnek
+> After three failed experiments, her perseverance finally led to a clean breakthrough.
+> (Üç başarısız deneyin ardından azmi sonunda net bir atılıma yol açtı.)
 
 ---
 
@@ -24517,6 +25073,23 @@
 
 ---
 
+## reverence
+- **Okunuş:** /ˈrev.ər.əns/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** derin saygı, hürmet, tazim (*treat with reverence* — derin saygıyla yaklaşmak)
+
+### Kalıplar
+- **hold in reverence:** derin saygı duymak
+- **hushed reverence:** sessiz hürmet
+
+### Örnek
+> Visitors walked through the ancient library in hushed reverence.
+> (Ziyaretçiler antik kütüphanede sessiz bir hürmet içinde yürüdüler.)
+
+---
+
 ## revert
 - **Okunuş:** /rɪˈvɜːt/
 - **Tür:** fiil
@@ -25620,6 +26193,23 @@
 
 ---
 
+## serenity
+- **Okunuş:** /səˈren.ə.ti/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** dinginlik, sükûnet, huzurlu sessizlik (*inner serenity* — içsel dinginlik)
+
+### Kalıplar
+- **atmosphere of serenity:** huzur ve dinginlik atmosferi
+- **disturb the serenity:** sükûneti bozmak
+
+### Örnek
+> Early morning walks by the lake always bring him a deep sense of serenity.
+> (Göl kenarındaki sabah erken yürüyüşleri ona her zaman derin bir dinginlik hissi verir.)
+
+---
+
 ## serve
 - **Okunuş:** /sɜːv/
 - **Tür:** fiil / isim
@@ -26527,6 +27117,23 @@
 
 ---
 
+## solitude
+- **Okunuş:** /ˈsɒl.ɪ.tjuːd/ (UK), /ˈsɑː.lə.tuːd/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** yalnızlık, inziva, tek başınalık (*peaceful solitude* — huzurlu yalnızlık)
+
+### Kalıplar
+- **seek solitude:** inzivaya çekilmek, yalnızlık aramak
+- **in solitude:** tek başına, inzivada
+
+### Örnek
+> The writer rented a small mountain cabin to work in complete solitude.
+> (Yazar tamamen inzivada çalışabilmek için küçük bir dağ kulübesi kiraladı.)
+
+---
+
 ## somber
 - **Okunuş:** /ˈsɒm.bər/ /ˈsɑːm.bɚ/
 - **Tür:** sıfat
@@ -27073,6 +27680,23 @@
 ### Örnek
 > The security guard was stabbed in the forearm while wrestling the burglar to the ground outside the bank.
 > (Güvenlik görevlisi, bankanın dışında hırsızı yere yatırmaya çalışırken ön kolundan bıçaklandı.)
+
+---
+
+## stability
+- **Okunuş:** /stəˈbɪl.ə.ti/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** istikrar, kararlılık, dengeli kalma (*economic stability* — ekonomik istikrar)
+
+### Kalıplar
+- **long-term stability:** uzun vadeli istikrar
+- **restore stability:** istikrarı yeniden sağlamak
+
+### Örnek
+> Automated health checks significantly improved the stability of the production cluster.
+> (Otomatik sağlık kontrolleri, üretim kümesinin kararlılığını önemli ölçüde artırdı.)
 
 ---
 
@@ -29362,6 +29986,23 @@
 
 ---
 
+## tranquility
+- **Okunuş:** /træŋˈkwɪl.ə.ti/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** huzur, sükûnet, dinginlik (*rural tranquility* — kırsal sükûnet)
+
+### Kalıplar
+- **shatter the tranquility:** huzuru / sükûneti bozmak
+- **peace and tranquility:** barış ve dinginlik
+
+### Örnek
+> The gentle sound of rain against the window added to the evening's tranquility.
+> (Pencereye vuran hafif yağmur sesi akşamın sükûnetine dinginlik kattı.)
+
+---
+
 ## transactions
 - **Okunuş:** /trænˈzæk.ʃənz/
 - **Tür:** isim (çoğul)
@@ -30834,6 +31475,23 @@
 
 ---
 
+## vitality
+- **Okunuş:** /vaɪˈtæl.ə.ti/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** canlılık, yaşam enerjisi, zindelik (*youthful vitality* — gençlik canlılığı)
+
+### Kalıplar
+- **full of vitality:** enerji ve canlılık dolu
+- **restore vitality:** zindeliği geri kazandırmak
+
+### Örnek
+> Regular sleep and outdoor exercise quickly restored his daily vitality.
+> (Düzenli uyku ve açık hava egzersizi günlük zindeliğini hızla geri kazandırdı.)
+
+---
+
 ## vivacious
 - **Okunuş:** /vɪˈveɪʃəs/
 - **Tür:** sıfat
@@ -31644,5 +32302,22 @@
 ### Örnek
 > Look at that historic windmill standing quietly upon yonder grassy hill.
 > (Şuradaki çimenli tepenin üzerinde sessizce duran o tarihi yel değirmenine bakın.)
+
+---
+
+## zeal
+- **Okunuş:** /ziːl/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** şevk, gayret, büyük coşku (*missionary zeal* — büyük gayret / adanmışlık)
+
+### Kalıplar
+- **with great zeal:** büyük bir şevk ve gayretle
+- **zeal for reform:** reform şevki
+
+### Örnek
+> She tackled the open-source migration with remarkable zeal and attention to detail.
+> (Açık kaynak geçişini dikkat çekici bir şevk ve ayrıntı titizliğiyle ele aldı.)
 
 ---

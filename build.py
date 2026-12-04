@@ -16,10 +16,10 @@ import re
 from collections import OrderedDict
 from pathlib import Path
 
-WORKSPACE = Path(__file__).resolve().parent.parent
-VOCAB_MD = WORKSPACE / "notes" / "40-english" / "vocabulary.md"
-INBOX_MD = WORKSPACE / "notes" / "00-inbox.md"
-VOCAB_HTML = WORKSPACE / "apps" / "vocab.html"
+REPO_DIR = Path(__file__).resolve().parent
+VOCAB_MD = REPO_DIR / "vocabulary.md"
+INBOX_MD = REPO_DIR / "inbox.md"
+VOCAB_HTML = REPO_DIR / "_site" / "index.html"
 
 
 def clean_line(s: str) -> str:
@@ -127,7 +127,9 @@ def parse_markdown(text: str) -> list[dict]:
         block = [l for l in lines[start_line + 1 : end_line] if l]
         while block and (re.match(r"^[-─━*]+$", block[-1]) or block[-1].startswith("# ")):
             block.pop()
-        entries.append(parse_block(word, block))
+        parsed = parse_block(word, block)
+        if parsed["okunus"] or parsed["tur"] or parsed["anlamlar"] or parsed["kaliplar"] or parsed["ornekler"]:
+            entries.append(parsed)
     return entries
 
 
@@ -541,8 +543,8 @@ def build_html(entries: list[dict]) -> str:
 
 <script>
 const RAW = {data_json};
-const norm = s => (s || "").toLowerCase()
-  .replace(/İ/g, "i").replace(/ı/g, "i").replace(/ş/g, "s")
+const norm = s => (s || "").replace(/İ/g, "i").toLowerCase().replace(/\u0307/g, "")
+  .replace(/ı/g, "i").replace(/ş/g, "s")
   .replace(/ğ/g, "g").replace(/ü/g, "u").replace(/ö/g, "o").replace(/ç/g, "c");
 
 const DATA = RAW.map(r => ({{
@@ -562,15 +564,17 @@ const detailEl = document.getElementById("detail");
 const statsEl = document.getElementById("stats");
 const themeBtn = document.getElementById("themeBtn");
 
-if (localStorage.getItem("vocab-theme") === "light") document.documentElement.setAttribute("data-theme", "light");
+try {{
+  if (localStorage.getItem("vocab-theme") === "light") document.documentElement.setAttribute("data-theme", "light");
+}} catch (_) {{}}
 themeBtn.onclick = () => {{
   const light = document.documentElement.getAttribute("data-theme") === "light";
   if (light) {{
     document.documentElement.removeAttribute("data-theme");
-    localStorage.setItem("vocab-theme", "dark");
+    try {{ localStorage.setItem("vocab-theme", "dark"); }} catch (_) {{}}
   }} else {{
     document.documentElement.setAttribute("data-theme", "light");
-    localStorage.setItem("vocab-theme", "light");
+    try {{ localStorage.setItem("vocab-theme", "light"); }} catch (_) {{}}
   }}
 }};
 
