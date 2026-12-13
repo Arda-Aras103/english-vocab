@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
 Normalize, deduplicate, and sort English vocabulary entries into
-/workspace/notes/40-english/vocabulary.md, and generate a fast,
-offline single-file Tokyo Night viewer at /workspace/apps/vocab.html.
+/home/ardaaras/antigravity/notes/40-english/vocabulary.md, and generate a fast,
+offline single-file Tokyo Night viewer at /home/ardaaras/antigravity/apps/vocab.html.
 
 Usage:
-  python3 /workspace/scripts/build_vocab.py                 # Rebuild vocab.html from vocabulary.md
-  python3 /workspace/scripts/build_vocab.py --normalize     # Deduplicate & sort vocabulary.md + rebuild HTML
-  python3 /workspace/scripts/build_vocab.py --import-inbox  # Merge 00-inbox.md into vocabulary.md + rebuild HTML
+  python3 /home/ardaaras/antigravity/scripts/build_vocab.py                 # Rebuild vocab.html from vocabulary.md
+  python3 /home/ardaaras/antigravity/scripts/build_vocab.py --normalize     # Deduplicate & sort vocabulary.md + rebuild HTML
+  python3 /home/ardaaras/antigravity/scripts/build_vocab.py --import-inbox  # Merge 00-inbox.md into vocabulary.md + rebuild HTML
 """
 
 import argparse
@@ -335,6 +335,67 @@ def build_html(entries: list[dict]) -> str:
     flex-shrink: 0;
   }}
   .theme-btn:hover {{ color: var(--fg); border-color: var(--accent); }}
+  .review-btn {{
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--fg-soft);
+    height: 36px;
+    padding: 0 11px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 550;
+    flex-shrink: 0;
+    transition: border-color .15s, color .15s, background .15s;
+  }}
+  .review-btn:hover {{ color: var(--fg); border-color: var(--accent); }}
+  .review-btn.active {{ background: var(--accent-bg); border-color: var(--accent); color: var(--accent); }}
+  .srs-bar {{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--fg-muted);
+  }}
+  .srs-sizes {{ display: flex; gap: 6px; align-items: center; }}
+  .srs-pill {{
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--fg-soft);
+    padding: 3px 9px;
+    border-radius: 99px;
+    font-size: 0.76rem;
+    cursor: pointer;
+  }}
+  .srs-pill.active, .srs-pill:hover {{ border-color: var(--accent); color: var(--accent); }}
+  .srs-actions {{
+    margin-top: 28px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }}
+  .srs-btn {{
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--fg);
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 550;
+    cursor: pointer;
+    transition: border-color .15s, background .15s;
+  }}
+  .srs-btn:hover {{ border-color: var(--accent); }}
+  .srs-btn.good {{ border-color: #6b9e78; color: #8fd19e; }}
+  .srs-btn.good:hover {{ background: rgba(107, 158, 120, 0.14); }}
+  .srs-btn.again {{ border-color: #c26d6d; color: #e29595; }}
+  .srs-btn.again:hover {{ background: rgba(194, 109, 109, 0.14); }}
+  .srs-btn.primary {{ background: var(--accent-bg); border-color: var(--accent); color: var(--accent); }}
   .sidebar-meta {{
     padding: 7px 16px;
     font-size: 0.74rem;
@@ -527,6 +588,7 @@ def build_html(entries: list[dict]) -> str:
       <div class="search-wrap">
         <input id="search" type="search" placeholder="Kelime veya anlam ara..." autocomplete="off" autofocus>
       </div>
+      <button class="review-btn" id="reviewBtn" title="Günlük Tekrar (SRS)">Tekrar</button>
       <button class="theme-btn" id="themeBtn" title="Açık / Koyu Tema">◐</button>
     </div>
     <div class="sidebar-meta">
@@ -563,6 +625,166 @@ const listEl = document.getElementById("wordList");
 const detailEl = document.getElementById("detail");
 const statsEl = document.getElementById("stats");
 const themeBtn = document.getElementById("themeBtn");
+const reviewBtn = document.getElementById("reviewBtn");
+
+const SRS_KEY = "vocab-srs-v1";
+const SRS_INTERVALS = [1, 3, 7, 14, 30];
+let reviewMode = false;
+let srsSize = 10;
+let srsQueue = [];
+let srsDone = 0;
+let srsRevealed = false;
+
+function todayStr(offsetDays = 0) {{
+  const d = new Date();
+  d.setDate(d.getDate() + offsetDays);
+  return d.toISOString().slice(0, 10);
+}}
+function loadSrs() {{
+  try {{ return JSON.parse(localStorage.getItem(SRS_KEY) || "{{}}") || {{}}; }} catch (_) {{ return {{}}; }}
+}}
+function saveSrs(map) {{
+  try {{ localStorage.setItem(SRS_KEY, JSON.stringify(map)); }} catch (_) {{}}
+}}
+function buildSrsQueue(size) {{
+  const srs = loadSrs();
+  const today = todayStr();
+  const due = [];
+  const unseen = [];
+  for (const item of DATA) {{
+    const rec = srs[item.wNorm];
+    if (!rec) unseen.push(item);
+    else if ((rec.due || "") <= today) due.push(item);
+  }}
+  const shuffle = arr => {{
+    for (let i = arr.length - 1; i > 0; i--) {{
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }}
+    return arr;
+  }};
+  return [...shuffle(due), ...shuffle(unseen)].slice(0, size);
+}}
+function countMastered() {{
+  const srs = loadSrs();
+  return Object.values(srs).filter(r => r && r.box >= 1).length;
+}}
+function startReview(size = srsSize) {{
+  srsSize = size;
+  reviewMode = true;
+  reviewBtn.classList.add("active");
+  srsQueue = buildSrsQueue(srsSize);
+  srsDone = 0;
+  srsRevealed = false;
+  renderReview();
+}}
+function exitReview() {{
+  reviewMode = false;
+  reviewBtn.classList.remove("active");
+  showDetail(selectedIdx);
+}}
+function gradeCard(knew) {{
+  const item = srsQueue.shift();
+  if (!item) return;
+  const srs = loadSrs();
+  const cur = srs[item.wNorm] || {{ box: 0 }};
+  if (knew) {{
+    const nextBox = Math.min((cur.box || 0) + 1, SRS_INTERVALS.length - 1);
+    srs[item.wNorm] = {{ box: nextBox, due: todayStr(SRS_INTERVALS[nextBox]) }};
+    srsDone++;
+  }} else {{
+    srs[item.wNorm] = {{ box: 0, due: todayStr(0) }};
+    srsQueue.push(item);
+  }}
+  saveSrs(srs);
+  srsRevealed = false;
+  renderReview();
+}}
+function renderReview() {{
+  const total = srsDone + srsQueue.length;
+  const mastered = countMastered();
+  const sizeButtons = [5, 10, 20].map(n =>
+    `<button class="srs-pill${{srsSize === n ? " active" : ""}}" data-srs-n="${{n}}">${{n}}</button>`
+  ).join("");
+  const bar = `
+    <div class="srs-bar">
+      <span>Günlük Tekrar · <strong>${{srsDone}} / ${{total}}</strong> · Öğrenilen: <strong>${{mastered}}</strong></span>
+      <div class="srs-sizes">
+        <span>Adet:</span>${{sizeButtons}}
+        <button class="srs-pill" id="srsExitBtn">Sözlük</button>
+      </div>
+    </div>
+  `;
+  if (!srsQueue.length) {{
+    detailEl.innerHTML = `
+      ${{bar}}
+      <h1 class="headword">Bugünkü tekrar tamam!</h1>
+      <p style="margin-top:14px;color:var(--fg-soft)">${{srsDone}} kelime gözden geçirildi. Toplam öğrenilen: ${{mastered}} / ${{DATA.length}}.</p>
+      <div class="srs-actions">
+        <button class="srs-btn primary" id="srsAgainBtn">Yeni Set Başlat (${{srsSize}})</button>
+        <button class="srs-btn" id="srsBackBtn">Sözlüğe Dön</button>
+      </div>
+    `;
+    document.getElementById("srsAgainBtn").onclick = () => startReview(srsSize);
+    document.getElementById("srsBackBtn").onclick = exitReview;
+    wireSrsBar();
+    return;
+  }}
+  const item = srsQueue[0];
+  const meaningsHtml = item.m.map(x => `<li>${{esc(x)}}</li>`).join("");
+  const phrasesHtml = item.p.length
+    ? `<section class="section"><div class="sec-title">Kalıplar</div><ul class="phrases">${{item.p.map(x => `<li>${{formatPhrase(x)}}</li>`).join("")}}</ul></section>`
+    : "";
+  let exHtml = "";
+  if (item.ex.length) {{
+    const lines = item.ex.map(l =>
+      l.startsWith("(") ? `<span class="tr">${{esc(l.replace(/^\\(|\\)$/g, ""))}}</span>` : `<div class="en">${{esc(l)}}</div>`
+    ).join("");
+    exHtml = `<section class="section"><div class="sec-title">Örnek</div><div class="example">${{lines}}</div></section>`;
+  }}
+  detailEl.innerHTML = `
+    ${{bar}}
+    <h1 class="headword">${{esc(item.w)}}</h1>
+    <div class="meta-line">
+      ${{item.ipa ? `<span class="ipa">${{esc(item.ipa)}}</span>` : ""}}
+      ${{item.pos ? `<span class="pos">${{esc(item.pos)}}</span>` : ""}}
+      <button class="speak" id="speakBtn">Dinle</button>
+    </div>
+    ${{srsRevealed ? `
+      <section class="section">
+        <div class="sec-title">Anlam</div>
+        <ul class="meanings">${{meaningsHtml}}</ul>
+      </section>
+      ${{phrasesHtml}}
+      ${{exHtml}}
+      <div class="srs-actions">
+        <button class="srs-btn again" id="srsForgotBtn">Tekrar Sor (1)</button>
+        <button class="srs-btn good" id="srsKnewBtn">Bildim (2)</button>
+      </div>
+    ` : `
+      <div class="srs-actions">
+        <button class="srs-btn primary" id="srsRevealBtn">Anlamı Göster (Space)</button>
+      </div>
+    `}}
+    <div class="hint">Kısayollar: <strong>Space</strong> anlamı göster · <strong>1</strong> tekrar sor · <strong>2</strong> bildim · <strong>Esc</strong> sözlüğe dön</div>
+  `;
+  document.getElementById("speakBtn").onclick = () => speak(item.w);
+  const rev = document.getElementById("srsRevealBtn");
+  if (rev) rev.onclick = () => {{ srsRevealed = true; renderReview(); }};
+  const fBtn = document.getElementById("srsForgotBtn");
+  if (fBtn) fBtn.onclick = () => gradeCard(false);
+  const kBtn = document.getElementById("srsKnewBtn");
+  if (kBtn) kBtn.onclick = () => gradeCard(true);
+  wireSrsBar();
+}}
+function wireSrsBar() {{
+  const ex = document.getElementById("srsExitBtn");
+  if (ex) ex.onclick = exitReview;
+  detailEl.querySelectorAll("[data-srs-n]").forEach(btn => {{
+    btn.onclick = () => startReview(Number(btn.dataset.srsN));
+  }});
+}}
+reviewBtn.onclick = () => reviewMode ? exitReview() : startReview(srsSize);
 
 try {{
   if (localStorage.getItem("vocab-theme") === "light") document.documentElement.setAttribute("data-theme", "light");
@@ -598,6 +820,10 @@ function formatPhrase(line) {{
 }}
 
 function showDetail(idx) {{
+  if (reviewMode) {{
+    reviewMode = false;
+    reviewBtn.classList.remove("active");
+  }}
   selectedIdx = idx;
   const item = filtered[idx];
   if (!item) {{
@@ -700,6 +926,12 @@ let t;
 searchEl.addEventListener("input", () => {{ clearTimeout(t); t = setTimeout(applyFilter, 50); }});
 
 document.addEventListener("keydown", e => {{
+  if (reviewMode && document.activeElement !== searchEl) {{
+    if (e.key === "Escape") {{ e.preventDefault(); exitReview(); return; }}
+    if (e.key === " " && !srsRevealed && srsQueue.length) {{ e.preventDefault(); srsRevealed = true; renderReview(); return; }}
+    if (srsRevealed && e.key === "1") {{ e.preventDefault(); gradeCard(false); return; }}
+    if (srsRevealed && e.key === "2") {{ e.preventDefault(); gradeCard(true); return; }}
+  }}
   if (e.key === "/" && document.activeElement !== searchEl) {{
     e.preventDefault(); searchEl.focus(); searchEl.select();
   }} else if (e.key === "Escape" && document.activeElement === searchEl) {{
