@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
 Normalize, deduplicate, and sort English vocabulary entries into
-/home/ardaaras/antigravity/notes/40-english/vocabulary.md, and generate a fast,
-offline single-file Tokyo Night viewer at /home/ardaaras/antigravity/apps/vocab.html.
+~/antigravity/notes/40-english/vocabulary.md, and generate a fast,
+offline single-file Tokyo Night viewer at ~/antigravity/apps/vocab.html.
 
 Usage:
-  python3 /home/ardaaras/antigravity/scripts/build_vocab.py                 # Rebuild vocab.html from vocabulary.md
-  python3 /home/ardaaras/antigravity/scripts/build_vocab.py --normalize     # Deduplicate & sort vocabulary.md + rebuild HTML
-  python3 /home/ardaaras/antigravity/scripts/build_vocab.py --import-inbox  # Merge 00-inbox.md into vocabulary.md + rebuild HTML
+  python3 ~/antigravity/scripts/build_vocab.py                 # Rebuild vocab.html from vocabulary.md
+  python3 ~/antigravity/scripts/build_vocab.py --normalize     # Deduplicate & sort vocabulary.md + rebuild HTML
+  python3 ~/antigravity/scripts/build_vocab.py --import-inbox  # Merge 00-inbox.md into vocabulary.md + rebuild HTML
 """
 
 import argparse
@@ -16,10 +16,44 @@ import re
 from collections import OrderedDict
 from pathlib import Path
 
-REPO_DIR = Path(__file__).resolve().parent
-VOCAB_MD = REPO_DIR / "vocabulary.md"
-INBOX_MD = REPO_DIR / "inbox.md"
-VOCAB_HTML = REPO_DIR / "_site" / "index.html"
+_SCRIPT_DIR = Path(__file__).resolve().parent
+_CANDIDATE_WS = _SCRIPT_DIR.parents[1] if len(_SCRIPT_DIR.parents) >= 2 else _SCRIPT_DIR
+if (_CANDIDATE_WS / "notes" / "40-english" / "vocabulary.md").exists():
+    WORKSPACE = _CANDIDATE_WS
+    VOCAB_MD = WORKSPACE / "notes" / "40-english" / "vocabulary.md"
+    TRACKER_MD = WORKSPACE / "notes" / "40-english" / "english-tracker.md"
+    INBOX_MD = WORKSPACE / "notes" / "00-inbox.md"
+    VOCAB_HTML = WORKSPACE / "apps" / "vocab.html"
+else:
+    WORKSPACE = _SCRIPT_DIR
+    VOCAB_MD = _SCRIPT_DIR / "vocabulary.md"
+    TRACKER_MD = _SCRIPT_DIR / "english-tracker.md"
+    INBOX_MD = _SCRIPT_DIR / "inbox.md"
+    VOCAB_HTML = _SCRIPT_DIR / "_site" / "index.html"
+
+_CHUNK_ROW_RE = re.compile(
+    r"^\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|$"
+)
+
+
+def parse_chunks_from_tracker(text: str) -> list[dict]:
+    out = []
+    for line in text.splitlines():
+        m = _CHUNK_ROW_RE.match(line.strip())
+        if not m:
+            continue
+        chunk = m.group(2).strip().strip("`")
+        status = m.group(5).strip()
+        mastered = ("oturdu" in status.lower()) or ("3/3" in status)
+        out.append({
+            "d": m.group(1).strip(),
+            "c": chunk,
+            "m": strip_md_inline(m.group(3).strip()),
+            "ex": strip_md_inline(m.group(4).strip()),
+            "s": status,
+            "ok": mastered,
+        })
+    return out
 
 
 def clean_line(s: str) -> str:
@@ -1766,10 +1800,14 @@ def main():
     else:
         print(f"Loaded {vocab_md}: {len(entries)} words")
 
+    chunks = []
+    if TRACKER_MD.exists():
+        chunks = parse_chunks_from_tracker(TRACKER_MD.read_text(encoding="utf-8"))
+
     vocab_html.parent.mkdir(parents=True, exist_ok=True)
-    vocab_html.write_text(build_html(entries), encoding="utf-8")
+    vocab_html.write_text(build_html(entries, chunks=chunks), encoding="utf-8")
     size_kb = vocab_html.stat().st_size / 1024
-    print(f"Wrote {vocab_html}: {len(entries)} words ({size_kb:.1f} KB)")
+    print(f"Wrote {vocab_html}: {len(entries)} words, {len(chunks)} active chunks ({size_kb:.1f} KB)")
 
 
 if __name__ == "__main__":
