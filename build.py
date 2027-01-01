@@ -1309,7 +1309,8 @@ function toggleTheme() {{
 document.querySelectorAll(".theme-toggle-btn").forEach(btn => {{ btn.onclick = toggleTheme; }});
 
 const _audioCache = new Map();
-let _currentAudio = null;
+const _audioEl = new Audio();
+_audioEl.preload = "none";
 
 function _speakTTS(word, rate = 0.92) {{
   if (!("speechSynthesis" in window)) return;
@@ -1320,17 +1321,42 @@ function _speakTTS(word, rate = 0.92) {{
   window.speechSynthesis.speak(u);
 }}
 
+function _playAudio(url) {{
+  return new Promise((resolve) => {{
+    let settled = false;
+    const done = (ok) => {{
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      _audioEl.onplaying = null;
+      _audioEl.onerror = null;
+      resolve(ok);
+    }};
+    const timer = setTimeout(() => done(false), 5000);
+    _audioEl.onplaying = () => done(true);
+    _audioEl.onerror = () => done(false);
+    try {{
+      _audioEl.pause();
+      _audioEl.src = url;
+      const p = _audioEl.play();
+      if (p && typeof p.catch === "function") p.catch(() => done(false));
+    }} catch (_) {{
+      done(false);
+    }}
+  }});
+}}
+
 async function speak(word) {{
-  if (_currentAudio) {{
-    _currentAudio.pause();
-    _currentAudio = null;
-  }}
+  _audioEl.pause();
   const clean = String(word || "").trim().toLowerCase();
   if (!clean) return;
 
   if (!_audioCache.has(clean) && !clean.includes(" ")) {{
     try {{
-      const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${{encodeURIComponent(clean)}}`);
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), 2500);
+      const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${{encodeURIComponent(clean)}}`, {{ signal: ctrl.signal }});
+      clearTimeout(t);
       if (res.ok) {{
         const data = await res.json();
         let best = "";
@@ -1352,15 +1378,12 @@ async function speak(word) {{
     }}
   }}
 
-  const audioUrl = _audioCache.get(clean);
-  if (audioUrl) {{
-    try {{
-      const audio = new Audio(audioUrl);
-      _currentAudio = audio;
-      await audio.play();
-      return;
-    }} catch (_) {{}}
-  }}
+  const dictUrl = _audioCache.get(clean);
+  if (dictUrl && await _playAudio(dictUrl)) return;
+
+  const fallbackUrl = `https://dict.youdao.com/dictvoice?audio=${{encodeURIComponent(clean)}}&type=2`;
+  if (await _playAudio(fallbackUrl)) return;
+
   _speakTTS(word);
 }}
 
