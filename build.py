@@ -1310,7 +1310,10 @@ document.querySelectorAll(".theme-toggle-btn").forEach(btn => {{ btn.onclick = t
 
 const _audioCache = new Map();
 const _audioEl = new Audio();
-_audioEl.preload = "none";
+_audioEl.preload = "auto";
+const _prefetchEl = new Audio();
+_prefetchEl.preload = "auto";
+let _prefetchTimer = null;
 
 function _speakTTS(word, rate = 0.92) {{
   if (!("speechSynthesis" in window)) return;
@@ -1319,6 +1322,38 @@ function _speakTTS(word, rate = 0.92) {{
   u.lang = "en-US";
   u.rate = rate;
   window.speechSynthesis.speak(u);
+}}
+
+function _audioCandidates(clean) {{
+  const urls = [];
+  if (!clean.includes(" ")) {{
+    urls.push(`https://ssl.gstatic.com/dictionary/static/sounds/20200429/${{encodeURIComponent(clean)}}--_us_1.mp3`);
+  }}
+  urls.push(`https://dict.youdao.com/dictvoice?audio=${{encodeURIComponent(clean)}}&type=2`);
+  return urls;
+}}
+
+function prefetchAudio(word) {{
+  const clean = String(word || "").trim().toLowerCase();
+  if (!clean || _audioCache.has(clean)) return;
+  clearTimeout(_prefetchTimer);
+  _prefetchTimer = setTimeout(() => {{
+    const urls = _audioCandidates(clean);
+    let idx = 0;
+    const tryNext = () => {{
+      if (idx >= urls.length) return;
+      const u = urls[idx++];
+      _prefetchEl.oncanplaythrough = () => {{
+        _audioCache.set(clean, u);
+        _prefetchEl.oncanplaythrough = null;
+        _prefetchEl.onerror = null;
+      }};
+      _prefetchEl.onerror = tryNext;
+      _prefetchEl.src = u;
+      _prefetchEl.load();
+    }};
+    tryNext();
+  }}, 150);
 }}
 
 function _playAudio(url) {{
@@ -1332,7 +1367,7 @@ function _playAudio(url) {{
       _audioEl.onerror = null;
       resolve(ok);
     }};
-    const timer = setTimeout(() => done(false), 5000);
+    const timer = setTimeout(() => done(false), 3500);
     _audioEl.onplaying = () => done(true);
     _audioEl.onerror = () => done(false);
     try {{
@@ -1351,39 +1386,16 @@ async function speak(word) {{
   const clean = String(word || "").trim().toLowerCase();
   if (!clean) return;
 
-  if (!_audioCache.has(clean) && !clean.includes(" ")) {{
-    try {{
-      const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 2500);
-      const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${{encodeURIComponent(clean)}}`, {{ signal: ctrl.signal }});
-      clearTimeout(t);
-      if (res.ok) {{
-        const data = await res.json();
-        let best = "";
-        for (const entry of Array.isArray(data) ? data : []) {{
-          for (const ph of entry.phonetics || []) {{
-            if (typeof ph.audio === "string" && ph.audio.startsWith("https://")) {{
-              if (ph.audio.includes("-us.")) {{ best = ph.audio; break; }}
-              if (!best) best = ph.audio;
-            }}
-          }}
-          if (best.includes("-us.")) break;
-        }}
-        _audioCache.set(clean, best);
-      }} else {{
-        _audioCache.set(clean, "");
-      }}
-    }} catch (_) {{
-      _audioCache.set(clean, "");
+  const cached = _audioCache.get(clean);
+  if (cached && await _playAudio(cached)) return;
+
+  for (const url of _audioCandidates(clean)) {{
+    if (url === cached) continue;
+    if (await _playAudio(url)) {{
+      _audioCache.set(clean, url);
+      return;
     }}
   }}
-
-  const dictUrl = _audioCache.get(clean);
-  if (dictUrl && await _playAudio(dictUrl)) return;
-
-  const fallbackUrl = `https://dict.youdao.com/dictvoice?audio=${{encodeURIComponent(clean)}}&type=2`;
-  if (await _playAudio(fallbackUrl)) return;
-
   _speakTTS(word);
 }}
 
@@ -1574,7 +1586,10 @@ function gradeCard(knew) {{
 
 function wireSrsActions() {{
   const sp = document.getElementById("srsSpeakBtn");
-  if (sp && srsQueue[0]) sp.onclick = () => speak(srsQueue[0].w);
+  if (sp && srsQueue[0]) {{
+    sp.onclick = () => speak(srsQueue[0].w);
+    prefetchAudio(srsQueue[0].w);
+  }}
 
   document.querySelectorAll("[data-srs-action]").forEach(btn => {{
     btn.onclick = () => {{
@@ -1748,6 +1763,7 @@ function showDetail(idx, fromClick = false) {{
     ${{exHtml}}
   `;
   document.getElementById("speakBtn").onclick = () => speak(item.w);
+  prefetchAudio(item.w);
 }}
 
 let lastLetter = "";
