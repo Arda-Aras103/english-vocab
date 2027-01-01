@@ -1308,13 +1308,60 @@ function toggleTheme() {{
 }}
 document.querySelectorAll(".theme-toggle-btn").forEach(btn => {{ btn.onclick = toggleTheme; }});
 
-function speak(word) {{
+const _audioCache = new Map();
+let _currentAudio = null;
+
+function _speakTTS(word, rate = 0.92) {{
   if (!("speechSynthesis" in window)) return;
   window.speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(word);
   u.lang = "en-US";
-  u.rate = 0.95;
+  u.rate = rate;
   window.speechSynthesis.speak(u);
+}}
+
+async function speak(word) {{
+  if (_currentAudio) {{
+    _currentAudio.pause();
+    _currentAudio = null;
+  }}
+  const clean = String(word || "").trim().toLowerCase();
+  if (!clean) return;
+
+  if (!_audioCache.has(clean) && !clean.includes(" ")) {{
+    try {{
+      const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${{encodeURIComponent(clean)}}`);
+      if (res.ok) {{
+        const data = await res.json();
+        let best = "";
+        for (const entry of Array.isArray(data) ? data : []) {{
+          for (const ph of entry.phonetics || []) {{
+            if (typeof ph.audio === "string" && ph.audio.startsWith("https://")) {{
+              if (ph.audio.includes("-us.")) {{ best = ph.audio; break; }}
+              if (!best) best = ph.audio;
+            }}
+          }}
+          if (best.includes("-us.")) break;
+        }}
+        _audioCache.set(clean, best);
+      }} else {{
+        _audioCache.set(clean, "");
+      }}
+    }} catch (_) {{
+      _audioCache.set(clean, "");
+    }}
+  }}
+
+  const audioUrl = _audioCache.get(clean);
+  if (audioUrl) {{
+    try {{
+      const audio = new Audio(audioUrl);
+      _currentAudio = audio;
+      await audio.play();
+      return;
+    }} catch (_) {{}}
+  }}
+  _speakTTS(word);
 }}
 
 function formatPhrase(line) {{

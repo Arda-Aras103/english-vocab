@@ -1,6 +1,22 @@
 # İngilizce Kelime Sözlüğü
 
-> Toplam **1989** benzersiz kelime · Alfabetik sıralı · Hızlı arama için `apps/vocab.html`
+> Toplam **2021** benzersiz kelime · Alfabetik sıralı · Hızlı arama için `apps/vocab.html`
+
+## aback
+- **Okunuş:** /əˈbæk/
+- **Tür:** zarf
+
+### Anlamlar
+- **Zarf:** şaşkına dönmüş halde, afallamış olarak (*taken aback by the news* — haber karşısında şaşkına dönmüş)
+
+### Kalıplar
+- **be taken aback (by sth):** (bir şey karşısında) afallamak, şaşkına dönmek
+
+### Örnek
+> I was completely taken aback by how quickly the team resolved the production outage.
+> (Ekibin üretim kesintisini bu kadar hızlı çözmesi karşısında tamamen şaşkına döndüm.)
+
+---
 
 ## aborting
 - **Okunuş:** /əˈbɔːtɪŋ/
@@ -85,7 +101,7 @@
 ---
 
 ## absorbed
-- **Okunuş:** —
+- **Okunuş:** /æbˈsɔɹbd/
 - **Tür:** sıfat / fiil (absorb past simple / past participle)
 
 ### Anlamlar
@@ -250,7 +266,7 @@
 ---
 
 ## accord
-- **Okunuş:** —
+- **Okunuş:** /əˈkɔːd/
 - **Tür:** isim / fiil
 
 ### Anlamlar
@@ -322,7 +338,7 @@
 ---
 
 ## accusations
-- **Okunuş:** —
+- **Okunuş:** /ˌæk.jə.ˈzeɪ.ʃən/
 - **Tür:** isim
 
 ### Anlamlar
@@ -332,6 +348,23 @@
 - **false accusations:** Asılsız suçlamalar, iftiralar
 - **deny the accusations:** Suçlamaları reddetmek
 - **face accusations of:** Suçlamalarıyla karşı karşıya kalmak
+
+---
+
+## accuse
+- **Okunuş:** /əˈkjuːz/
+- **Tür:** fiil
+
+### Anlamlar
+- **Fiil:** suçlamak, itham etmek (*accuse someone of lying* — birini yalan söylemekle suçlamak)
+
+### Kalıplar
+- **accuse sb of (doing) sth:** birini bir şey yapmakla suçlamak
+- **falsely accuse:** haksız yere suçlamak
+
+### Örnek
+> The audit team refused to accuse anyone of negligence before reviewing the server logs.
+> (Denetim ekibi sunucu günlüklerini incelemeden kimseyi ihmalle suçlamayı reddetti.)
 
 ---
 
@@ -511,6 +544,24 @@
 ### Örnek
 > The retired aerospace engineer was widely admired for her groundbreaking contributions to lunar navigation systems.
 > (Emekli havacılık mühendisi, Ay navigasyon sistemlerine yaptığı çığır açan katkılardan ötürü yaygın biçimde takdir edildi ve hayranlık topladı.)
+
+---
+
+## adolescent
+- **Okunuş:** /ˌæd.əˈles.ənt/
+- **Tür:** isim / sıfat
+
+### Anlamlar
+- **İsim:** ergen, genç (*rebellious adolescent* — asi ergen)
+- **Sıfat:** ergenlik çağına ait, gençlik dönemine özgü (*adolescent behavior* — ergenlik davranışı)
+
+### Kalıplar
+- **adolescent years:** ergenlik yılları
+- **adolescent development:** ergenlik gelişimi
+
+### Örnek
+> Sleep deprivation is particularly common among adolescents juggling heavy coursework and late-night screen time.
+> (Uyku yoksunluğu, yoğun ders yükü ile gece geç saatlere kadar ekran başında kalmayı dengelemeye çalışan ergenler arasında özellikle yaygındır.)
 
 ---
 
@@ -794,7 +845,7 @@
 ---
 
 ## ajar
-- **Okunuş:** —
+- **Okunuş:** /əˈd͡ʒɑː/
 - **Tür:** sıfat
 
 ### Anlamlar
@@ -1002,7 +1053,7 @@
 ---
 
 ## ambushed
-- **Okunuş:** —
+- **Okunuş:** /ˈæm.bʊʃt/
 - **Tür:** fiil (past simple / past participle) / sıfat
 
 ### Anlamlar
@@ -1392,7 +1443,7 @@
 ---
 
 ## applaud
-- **Okunuş:** —
+- **Okunuş:** /əˈplɔːd/
 - **Tür:** fiil
 
 ### Anlamlar
@@ -1981,6 +2032,23 @@
 
 ---
 
+## at the expense of
+- **Okunuş:** /æt ði ɪkˈspens əv/
+- **Tür:** deyim / edat öbeği
+
+### Anlamlar
+- **Deyim:** ... pahasına, ... zararına (*win rate at the expense of extra guesses* — ekstra tahminler pahasına kazanma oranı)
+
+### Kalıplar
+- **at the expense of quality:** kaliteden ödün verme pahasına
+- **at someone's expense:** birinin sırtından / zararına
+
+### Örnek
+> The shortcut improved our speed at the expense of long-term maintainability.
+> (Kısayol, uzun vadeli sürdürülebilirlik pahasına hızımızı artırdı.)
+
+---
+
 ## atone
 - **Okunuş:** /əˈtəʊn/
 - **Tür:** fiil
@@ -2346,7 +2414,7 @@
 ---
 
 ## bares
-- **Okunuş:** —
+- **Okunuş:** /bɛəz/
 - **Tür:** fiil (3. tekil şahıs) / isim
 
 ### Anlamlar
@@ -2503,7 +2571,7 @@
 ---
 
 ## belly
-- **Okunuş:** —
+- **Okunuş:** /bɛli/
 - **Tür:** isim / fiil
 
 ### Anlamlar
@@ -2839,7 +2907,7 @@
 ---
 
 ## blast
-- **Okunuş:** —
+- **Okunuş:** /blɑːst/
 - **Tür:** isim / fiil
 
 ### Anlamlar
@@ -2910,7 +2978,7 @@
 ---
 
 ## bloodlust
-- **Okunuş:** —
+- **Okunuş:** /ˈblʌdˌlʌst/
 - **Tür:** isim
 
 ### Anlamlar
@@ -2969,7 +3037,7 @@
 ---
 
 ## blunt
-- **Okunuş:** —
+- **Okunuş:** /blʌnt/
 - **Tür:** sıfat
 
 ### Anlamlar
@@ -3247,7 +3315,7 @@
 ---
 
 ## brat
-- **Okunuş:** —
+- **Okunuş:** /bɹat/
 - **Tür:** isim
 
 ### Anlamlar
@@ -4463,6 +4531,24 @@
 ### Örnek
 > The thrilling mystery novel reached its climax in the final chapter.
 > (Heyecan dolu gizem romanı doruk noktasına son bölümde ulaştı.)
+
+---
+
+## cling
+- **Okunuş:** /klɪŋ/
+- **Tür:** fiil
+
+### Anlamlar
+- **Fiil:** sıkıca tutunmak, sarılmak, yapışmak (*cling to a branch* — bir dala sıkıca tutunmak)
+- **Fiil:** (duygusal veya düşünsel olarak) bırakmamak, sımsıkı bağlı kalmak (*cling to hope* — umuda tutunmak)
+
+### Kalıplar
+- **cling to the past:** geçmişe saplanıp kalmak
+- **cling on for dear life:** can havliyle tutunmak
+
+### Örnek
+> Even after the market shifted, the legacy firm continued to cling to its outdated pricing model.
+> (Pazar değişmesine rağmen köklü şirket eski fiyatlandırma modeline sıkı sıkıya bağlı kalmayı sürdürdü.)
 
 ---
 
@@ -6425,7 +6511,7 @@
 ---
 
 ## contrary
-- **Okunuş:** —
+- **Okunuş:** /ˈkɒntɹəɹi/
 - **Tür:** sıfat / isim
 
 ### Anlamlar
@@ -6757,7 +6843,7 @@
 ---
 
 ## cork
-- **Okunuş:** —
+- **Okunuş:** /kɔːk/
 - **Tür:** isim / fiil
 
 ### Anlamlar
@@ -8632,6 +8718,25 @@
 
 ---
 
+## digest
+- **Okunuş:** /daɪˈdʒest/ (fiil) · /ˈdaɪ.dʒest/ (isim)
+- **Tür:** fiil / isim
+
+### Anlamlar
+- **Fiil:** sindirmek, hazmetmek (*digest heavy food* — ağır yemeği sindirmek)
+- **Fiil:** özümsemek, kavramak, içine sindirmek (*digest the news* — haberi sindirmek/kavramak)
+- **İsim:** derleme, özet bülten (*weekly tech digest* — haftalık teknoloji özeti)
+
+### Kalıplar
+- **easy to digest:** sindirimi kolay / anlaşılması kolay
+- **news / paper digest:** haber / makale özeti
+
+### Örnek
+> Take a few minutes to digest the architecture diagram before we start splitting the services.
+> (Servisleri bölmeye başlamadan önce mimari diyagramı özümsemek için birkaç dakika ayır.)
+
+---
+
 ## dignity
 - **Okunuş:** /ˈdɪɡ.nə.ti/
 - **Tür:** isim
@@ -9858,6 +9963,22 @@
 
 ---
 
+## easier said than done
+- **Okunuş:** /ˈiːziə sed ðæn dʌn/ (UK) · /ˈiːziər sed ðæn dʌn/ (US)
+- **Tür:** deyim
+
+### Anlamlar
+- **Deyim:** söylemesi kolay, yapması zor (*cutting costs is easier said than done* — maliyetleri kısmak söylemesi kolay, yapması zor)
+
+### Kalıplar
+- **that's easier said than done:** onu söylemesi kolay, yapması zor
+
+### Örnek
+> Migrating a legacy database with zero downtime is easier said than done.
+> (Eski bir veritabanını sıfır kesintiyle taşımak söylemesi kolay, yapması zor bir iştir.)
+
+---
+
 ## echo
 - **Okunuş:** /ˈekəʊ/
 - **Tür:** isim / fiil
@@ -10778,6 +10899,23 @@
 ### Örnek
 > Her remarkable ability to speak seven languages fluently was the envy of all her diplomatic colleagues.
 > (Yedi dili akıcı bir şekilde konuşabilme konusundaki olağanüstü yeteneği, tüm diplomat meslektaşlarının gıpta ve imrenme kaynağıydı.)
+
+---
+
+## epiphany
+- **Okunuş:** /ɪˈpɪf.ə.ni/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** ani aydınlanma, birdenbire kavrayış, jetonun düşmesi (*a sudden epiphany* — ani bir aydınlanma)
+
+### Kalıplar
+- **have an epiphany:** ani bir aydınlanma yaşamak
+- **moment of epiphany:** aydınlanma anı
+
+### Örnek
+> Halfway through a long walk without her phone, she had an epiphany about how to simplify the architecture.
+> (Telefonunu almadan çıktığı uzun yürüyüşün yarısında mimariyi nasıl sadeleştireceğine dair ani bir aydınlanma yaşadı.)
 
 ---
 
@@ -12409,6 +12547,23 @@
 
 ---
 
+## fixated
+- **Okunuş:** /fɪkˈseɪ.tɪd/ /ˈfɪk.seɪ.tɪd/
+- **Tür:** sıfat
+
+### Anlamlar
+- **Sıfat:** saplantılı, takıntılı, gözünü tek bir noktaya dikmiş (*fixated on details* — ayrıntılara takıntılı)
+
+### Kalıplar
+- **be fixated on something:** bir şeye takıntılı olmak / kafayı takmak
+- **fixated gaze:** sabitlenip kalmış bakış
+
+### Örnek
+> Investors became so fixated on short-term quarterly metrics that they overlooked the company's long-term research pipeline.
+> (Yatırımcılar kısa vadeli çeyreklik metriklere o kadar takıntılı hâle geldi ki şirketin uzun vadeli araştırma sürecini gözden kaçırdılar.)
+
+---
+
 ## fixed
 - **Okunuş:** /fɪkst/
 - **Tür:** sıfat
@@ -13327,6 +13482,24 @@
 
 ---
 
+## furrow
+- **Okunuş:** /ˈfʌr.əʊ/ /ˈfɜːr.oʊ/
+- **Tür:** isim / fiil
+
+### Anlamlar
+- **İsim:** saban izi, tarla yarığı; derin kırışıklık (*deep furrows on his forehead* — alnındaki derin kırışıklıklar)
+- **Fiil:** çatmak, kırıştırmak; sabanla sürmek (*furrow one's brow* — kaşlarını çatmak)
+
+### Kalıplar
+- **furrow one's brow:** kaşlarını çatmak / alnını kırıştırmak
+- **plough a lonely furrow:** tek başına / kendi bildiği yolda ilerlemek
+
+### Örnek
+> She furrowed her brow as she noticed an unexpected discrepancy in the benchmark logs.
+> (Kıyaslama kayıtlarında beklenmedik bir tutarsızlık fark edince kaşlarını çattı.)
+
+---
+
 ## furrows
 - **Okunuş:** —
 - **Tür:** isim / fiil (furrow)
@@ -13370,6 +13543,24 @@
 ### Örnek
 > The house is in a great neighborhood; furthermore, the price is very reasonable.
 > (Ev harika bir semtte; üstelik/ayrıca fiyatı da son derece makul.)
+
+---
+
+## fussy
+- **Okunuş:** /ˈfʌs.i/
+- **Tür:** sıfat
+
+### Anlamlar
+- **Sıfat:** titiz, müşkülpesent, seçici, kolay beğenmeyen (*a fussy eater* — yemek seçen biri)
+- **Sıfat:** gereksiz yere süslü veya karmaşık (*fussy design* — fazla karmaşık / göz yoran tasarım)
+
+### Kalıplar
+- **fussy eater:** yemek seçen kişi
+- **be fussy about:** ... konusunda çok titiz / seçici olmak
+
+### Örnek
+> I'm not usually fussy about where we eat, as long as the place isn't too noisy to hold a conversation.
+> (Sohbet edilemeyecek kadar gürültülü olmadığı sürece nerede yemek yediğimiz konusunda genelde seçici değilim.)
 
 ---
 
@@ -14574,6 +14765,24 @@
 ### Örnek
 > The robotic planetary rover was engineered to endure the bitterly cold and hostile Martian surface conditions.
 > (Robotik gezegen gezgini, Mars yüzeyinin dondurucu derecede soğuk ve elverişsiz/hasmane koşullarına dayanacak şekilde tasarlandı.)
+
+---
+
+## huddled
+- **Okunuş:** /ˈhʌd.əld/
+- **Tür:** sıfat / fiil
+
+### Anlamlar
+- **Sıfat:** birbirine sokulmuş, büzülmüş, sıkışık halde toplanmış (*huddled together* — birbirine sokulmuş halde)
+- **Fiil:** toplanmak, büzülmek, kafa kafaya vermek (*huddle around a fire* — ateşin etrafında toplanmak)
+
+### Kalıplar
+- **huddled masses:** sıkışık haldeki kalabalıklar / yığınlar
+- **huddle together:** birbirine sokulmak, sıkışık halde toplanmak
+
+### Örnek
+> The hikers sat huddled around the small campfire to stay warm in the freezing wind.
+> (Yürüyüşçüler dondurucu rüzgârda ısınmak için küçük kamp ateşinin etrafında birbirine sokulmuş halde oturdular.)
 
 ---
 
@@ -15807,6 +16016,24 @@
 
 ---
 
+## insecurity
+- **Okunuş:** /ˌɪn.sɪˈkjʊə.rə.ti/ (UK), /ˌɪn.səˈkjʊr.ə.ti/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** güvensizlik, özgüven eksikliği (*personal insecurities* — kişisel güvensizlikler)
+- **İsim:** emniyetsizlik, belirsizlik (*job insecurity* — iş güvencesizliği)
+
+### Kalıplar
+- **deep-seated insecurity:** köklü güvensizlik / özgüven eksikliği
+- **financial insecurity:** maddi güvencesizlik
+
+### Örnek
+> Talking openly with mentors helped him overcome his insecurities about presenting in English.
+> (Mentorlarla açıkça konuşmak, İngilizce sunum yapma konusundaki güvensizliklerini aşmasına yardımcı oldu.)
+
+---
+
 ## insidious
 - **Okunuş:** /ɪnˈsɪd.i.əs/
 - **Tür:** sıfat
@@ -17007,7 +17234,7 @@
 ---
 
 ## itchy
-- **Okunuş:** —
+- **Okunuş:** /ˈɪtʃi/
 - **Tür:** sıfat
 
 ### Anlamlar
@@ -17533,6 +17760,22 @@
 
 ---
 
+## lead astray
+- **Okunuş:** /liːd əˈstreɪ/
+- **Tür:** fiil öbeği
+
+### Anlamlar
+- **Fiil:** yanlış yönlendirmek, yoldan çıkarmak (*popular advice led us astray* — popüler tavsiyeler bizi yanlış yönlendirdi)
+
+### Kalıplar
+- **be led astray by something:** bir şey tarafından yanlış yönlendirilmek
+
+### Örnek
+> Relying on intuition alone can easily lead you astray in probability problems.
+> (Olasılık problemlerinde yalnızca sezgiye güvenmek seni kolayca yanlış yönlendirebilir.)
+
+---
+
 ## leakage
 - **Okunuş:** /ˈliː.kɪdʒ/
 - **Tür:** isim
@@ -17815,6 +18058,24 @@
 
 ---
 
+## lingering
+- **Okunuş:** /ˈlɪŋ.ɡə.rɪŋ/ /ˈlɪŋ.ɡɚ.ɪŋ/
+- **Tür:** sıfat / fiil (-ing)
+
+### Anlamlar
+- **Sıfat:** geçmek bilmeyen, uzun süre kalan, süregelen (*lingering doubt* — dinmeyen/süregelen şüphe)
+- **Sıfat:** oyalanan, ağırdan alan (*a lingering look* — uzun ve ayrılmak bilmeyen bir bakış)
+
+### Kalıplar
+- **lingering doubts / questions:** akılda kalan / dinmeyen şüpheler / sorular
+- **lingering effects:** kalıcı / uzun süre devam eden etkiler
+
+### Örnek
+> Even after the patch was deployed, there were still lingering doubts about the database lock contention.
+> (Yama yayınlandıktan sonra bile veritabanı kilit çekişmesi konusunda dinmeyen şüpheler vardı.)
+
+---
+
 ## literacy
 - **Okunuş:** /ˈlɪtərəsi/
 - **Tür:** isim
@@ -18011,7 +18272,7 @@
 ---
 
 ## lumps
-- **Okunuş:** —
+- **Okunuş:** /lʌmp/
 - **Tür:** isim. Tekil: lump
 
 ### Anlamlar
@@ -18170,6 +18431,23 @@
 ### Örnek
 > The emergency warning system was triggered automatically due to an electrical malfunction.
 > (Acil durum uyarı sistemi elektriksel bir arıza nedeniyle otomatik olarak tetiklendi.)
+
+---
+
+## malnutrition
+- **Okunuş:** /ˌmæl.njuːˈtrɪʃ.ən/ /ˌmæl.nuːˈtrɪʃ.ən/
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** yetersiz veya dengesiz beslenme (*severe malnutrition* — ağır yetersiz beslenme)
+
+### Kalıplar
+- **chronic malnutrition:** kronik yetersiz beslenme
+- **suffer from malnutrition:** yetersiz beslenme sorunu yaşamak
+
+### Örnek
+> Humanitarian agencies warned that prolonged drought could trigger widespread malnutrition across the region.
+> (İnsani yardım kuruluşları, uzayan kuraklığın bölge genelinde yaygın yetersiz beslenmeyi tetikleyebileceği konusunda uyardı.)
 
 ---
 
@@ -18677,6 +18955,25 @@
 
 ---
 
+## mild
+- **Okunuş:** /maɪld/
+- **Tür:** sıfat
+
+### Anlamlar
+- **Sıfat:** hafif, şiddetsiz, ılımlı (*mild symptoms* — hafif belirtiler; *mild weather* — ılıman hava)
+- **Sıfat:** yumuşak huylu, sakin (*a mild manner* — sakin/yumuşak bir tavır)
+- **Sıfat:** acısız, yumuşak tatlı (*mild curry* — az acılı köri)
+
+### Kalıplar
+- **mild winter / climate:** ılıman kış / iklim
+- **to put it mildly:** hafif tabirle / kibarca söylemek gerekirse
+
+### Örnek
+> Saying the legacy deployment script was fragile would be putting it mildly.
+> (Eski dağıtım betiğinin kırılgan olduğunu söylemek en hafif tabirle durumu yumuşatmak olur.)
+
+---
+
 ## minor
 - **Okunuş:** /ˈmaɪnər/
 - **Tür:** sıfat / isim
@@ -18991,7 +19288,7 @@
 ---
 
 ## mound
-- **Okunuş:** —
+- **Okunuş:** /maʊnd/
 - **Tür:** isim
 
 ### Anlamlar
@@ -19104,7 +19401,7 @@
 ---
 
 ## mushy
-- **Okunuş:** —
+- **Okunuş:** /ˈmʊʃi/
 - **Tür:** sıfat
 
 ### Anlamlar
@@ -19146,6 +19443,22 @@
 ### Örnek
 > It was naive of the beginner investor to assume that volatile cryptocurrency prices would always rise.
 > (Acemi yatırımcının değişken kripto para fiyatlarının sürekli yükseleceğini varsayması oldukça safça ve toyca bir hareketti.)
+
+---
+
+## narrow down
+- **Okunuş:** /ˈnærəʊ daʊn/ (UK) · /ˈnæroʊ daʊn/ (US)
+- **Tür:** öbek fiil
+
+### Anlamlar
+- **Fiil:** seçenekleri daraltmak, elemek (*narrow down the list of candidates* — aday listesini daraltmak)
+
+### Kalıplar
+- **narrow something down to:** bir şeyi belirli seçeneklere indirgemek
+
+### Örnek
+> Each log filter helps us narrow down the root cause of the outage.
+> (Her log filtresi kesintinin kök nedenini daraltmamıza yardımcı olur.)
 
 ---
 
@@ -19339,7 +19652,7 @@
 ---
 
 ## nerves
-- **Okunuş:** —
+- **Okunuş:** /nɛɾvz/
 - **Tür:** isim
 
 ### Anlamlar
@@ -20126,6 +20439,23 @@
 ### Örnek
 > Many global airlines offer passengers the option to purchase carbon offsets for their flights.
 > (Birçok küresel havayolu yolculara uçuşları için karbon dengelemesi satın alma seçeneği sunar.)
+
+---
+
+## ominous
+- **Okunuş:** /ˈɒm.ɪ.nəs/ (UK) · /ˈɑː.mɪ.nəs/ (US)
+- **Tür:** sıfat
+
+### Anlamlar
+- **Sıfat:** uğursuz, kötü bir şeyin habercisi, tehditkâr (*ominous clouds* — fırtına habercisi uğursuz bulutlar)
+
+### Kalıplar
+- **ominous silence:** tekinsiz / uğursuz sessizlik
+- **ominous sign:** kötüye işaret, uğursuz alamet
+
+### Örnek
+> An ominous silence fell over the server room right before the primary database cluster went offline.
+> (Ana veritabanı kümesi çevrimdışı olmadan hemen önce sunucu odasına tekinsiz bir sessizlik çöktü.)
 
 ---
 
@@ -21237,6 +21567,23 @@
 
 ---
 
+## petite
+- **Okunuş:** /pəˈtiːt/
+- **Tür:** sıfat
+
+### Anlamlar
+- **Sıfat:** ufak tefek, minyon, narin yapılı (*a petite frame* — minyon bir yapı)
+
+### Kalıplar
+- **petite size:** minyon / küçük beden (giyim)
+- **petite build:** ufak tefek / narin vücut yapısı
+
+### Örnek
+> Although she has a petite build, she easily outpaced most of the group on the steep alpine trail.
+> (Minyon bir yapıya sahip olmasına rağmen dik alp patikasında grubun çoğunu rahatlıkla geride bıraktı.)
+
+---
+
 ## pharloom
 - **Okunuş:** /ˈfɑː.luːm/ /ˈfɑːr.luːm/
 - **Tür:** özel isim
@@ -21286,7 +21633,7 @@
 ---
 
 ## pile
-- **Okunuş:** —
+- **Okunuş:** /paɪl/
 - **Tür:** isim / fiil
 
 ### Anlamlar
@@ -21491,7 +21838,7 @@
 ---
 
 ## pleasantly
-- **Okunuş:** —
+- **Okunuş:** /ˈplɛzəntli/
 - **Tür:** zarf
 
 ### Anlamlar
@@ -22410,7 +22757,7 @@
 ---
 
 ## pristine
-- **Okunuş:** —
+- **Okunuş:** /pɹɪsˈtaɪn/
 - **Tür:** sıfat
 
 ### Anlamlar
@@ -23120,6 +23467,24 @@
 
 ---
 
+## quarrel
+- **Okunuş:** /ˈkwɒr.əl/ (UK), /ˈkwɔːr.əl/ (US)
+- **Tür:** isim / fiil
+
+### Anlamlar
+- **İsim:** tartışma, ağız kavgası, anlaşmazlık (*a bitter quarrel* — hararetli bir tartışma)
+- **Fiil:** kavga etmek, tartışmak (*quarrel over money* — para yüzünden tartışmak)
+
+### Kalıplar
+- **pick a quarrel (with sb):** (biriyle) kavga çıkarmak, sataşmak
+- **have no quarrel with:** bir şeyle derdi / itirazı olmamak
+
+### Örnek
+> They had a brief quarrel over the API design, but reached a solid compromise by afternoon.
+> (API tasarımı üzerine kısa bir tartışma yaşadılar ama öğleden sonra sağlam bir uzlaşmaya vardılar.)
+
+---
+
 ## query
 - **Okunuş:** /ˈkwɪəri/
 - **Tür:** isim / fiil
@@ -23609,7 +23974,7 @@
 ---
 
 ## recite
-- **Okunuş:** —
+- **Okunuş:** /ɹɪˈsaɪt/
 - **Tür:** fiil
 
 ### Anlamlar
@@ -23618,7 +23983,7 @@
 ---
 
 ## reckless
-- **Okunuş:** —
+- **Okunuş:** /ˈɹɛkləs/
 - **Tür:** sıfat
 
 ### Anlamlar
@@ -23627,6 +23992,23 @@
 ### Kalıplar
 - **reckless driving:** Dikkatsiz, tehlikeli araç kullanımı
 - **reckless behavior:** Pervasız davranış
+
+---
+
+## reclusive
+- **Okunuş:** /rɪˈkluː.sɪv/
+- **Tür:** sıfat
+
+### Anlamlar
+- **Sıfat:** münzevi, içine kapanık, toplumdan uzak duran (*a reclusive billionaire* — toplumdan uzak yaşayan bir milyarder)
+
+### Kalıplar
+- **lead a reclusive life:** münzevi / insanlardan uzak bir hayat sürmek
+- **reclusive nature:** içine kapanık yapı
+
+### Örnek
+> The reclusive founder rarely gave interviews, preferring to communicate solely through technical essays.
+> (Münzevi kurucu nadiren röportaj veriyor, yalnızca teknik makaleler aracılığıyla iletişim kurmayı tercih ediyordu.)
 
 ---
 
@@ -24012,6 +24394,22 @@
 ### Örnek
 > Passengers are requested to refrain from using electronic devices during airplane takeoff and landing.
 > (Yolculardan uçağın kalkışı ve inişi sırasında elektronik cihazları kullanmaktan kaçınmaları rica olunur.)
+
+---
+
+## reframe
+- **Okunuş:** /ˌriːˈfreɪm/
+- **Tür:** fiil
+
+### Anlamlar
+- **Fiil:** yeniden çerçevelemek, bakış açısını değiştirmek (*reframe the problem* — problemi yeniden çerçevelemek)
+
+### Kalıplar
+- **reframe how we think about X:** X hakkında düşünme biçimimizi yeniden çerçevelemek
+
+### Örnek
+> Reframing Wordle as an information-partitioning puzzle makes the math much clearer.
+> (Wordle'ı bir bilgi bölümleme bulmacası olarak yeniden çerçevelemek matematiğini çok daha netleştirir.)
 
 ---
 
@@ -24958,6 +25356,24 @@
 
 ---
 
+## retort
+- **Okunuş:** /rɪˈtɔːt/ /rɪˈtɔːrt/
+- **Tür:** fiil / isim
+
+### Anlamlar
+- **Fiil:** hazırcevap veya sert bir biçimde karşılık vermek, terslemek (*retort sharply* — sertçe karşılık vermek)
+- **İsim:** keskin/hazırcevap karşılık, laf sokma (*a witty retort* — zekice bir karşılık)
+
+### Kalıplar
+- **sharp retort:** keskin / sert karşılık
+- **witty retort:** hazırcevap / esprili karşılık
+
+### Örnek
+> "At least my code compiles on the first try," he retorted with a wry smile.
+> ("En azından benim kodum ilk denemede derleniyor," diye alaycı bir gülümsemeyle karşılık verdi.)
+
+---
+
 ## retract
 - **Okunuş:** /rɪˈtrækt/
 - **Tür:** fiil
@@ -25450,6 +25866,23 @@
 ### Örnek
 > Early primitive humans relied on rudimentary stone hand-axes for survival.
 > (İlk çağlardaki ilkel insanlar hayatta kalmak için başlangıç düzeyindeki basit taş el baltalarına dayandılar.)
+
+---
+
+## rule out
+- **Okunuş:** /ruːl aʊt/
+- **Tür:** öbek fiil
+
+### Anlamlar
+- **Fiil:** ihtimal dışı bırakmak, elemek (*rule out a hypothesis* — bir hipotezi elemek)
+
+### Kalıplar
+- **cannot rule out:** ihtimal dışı bırakamamak
+- **rule someone/something out:** birini/bir şeyi seçenek dışı bırakmak
+
+### Örnek
+> We ran a quick DNS check to rule out network issues before touching the server config.
+> (Sunucu ayarlarına dokunmadan önce ağ sorunlarını elemek için hızlı bir DNS kontrolü yaptık.)
 
 ---
 
@@ -26531,6 +26964,24 @@
 ### Örnek
 > Growing up with an older sibling taught her how to share and compromise early on.
 > (Büyük bir kardeşle büyümek ona erkenden paylaşmayı ve uzlaşmayı öğretti.)
+
+---
+
+## sickening
+- **Okunuş:** /ˈsɪk.ən.ɪŋ/
+- **Tür:** sıfat
+
+### Anlamlar
+- **Sıfat:** mide bulandırıcı, iğrenç, tiksindirici (*a sickening smell* — mide bulandırıcı bir koku)
+- **Sıfat:** ürpertici, dehşet verici (*a sickening thud* — ürpertici bir küt sesi)
+
+### Kalıplar
+- **a sickening feeling:** mide bulandıran / iç kaldıran bir his
+- **sickening cruelty:** tiksindirici zalimlik
+
+### Örnek
+> She felt a sickening drop in her stomach when she realized the backup had failed.
+> (Yedeklemenin başarısız olduğunu fark ettiğinde midesinde bulandırıcı bir boşluk hissetti.)
 
 ---
 
@@ -29006,6 +29457,22 @@
 
 ---
 
+## sweep under the rug
+- **Okunuş:** /swiːp ˈʌndə ðə rʌɡ/ (UK) · /swiːp ˈʌndər ðə rʌɡ/ (US)
+- **Tür:** deyim
+
+### Anlamlar
+- **Deyim:** halının altına süpürmek, görmezden gelip geçiştirmek (*sweep technical debt under the rug* — teknik borcu halının altına süpürmek)
+
+### Kalıplar
+- **sweep a problem under the rug:** bir sorunu görmezden gelip geçiştirmek
+
+### Örnek
+> We shouldn't sweep flaky tests under the rug just to ship the release on time.
+> (Sürümü zamanında çıkarmak için kararsız testleri halının altına süpürmemeliyiz.)
+
+---
+
 ## swiftly
 - **Okunuş:** /ˈswɪftli/
 - **Tür:** zarf
@@ -29168,6 +29635,22 @@
 
 ---
 
+## take for granted
+- **Okunuş:** /teɪk fə ˈɡrɑːntɪd/ (UK) · /teɪk fər ˈɡræntɪd/ (US)
+- **Tür:** deyim
+
+### Anlamlar
+- **Deyim:** sorgulamadan doğru kabul etmek; kıymetini bilmeden cepte görmek (*beliefs we take for granted* — sorgulamadan doğru kabul ettiğimiz inançlar)
+
+### Kalıplar
+- **take something for granted:** bir şeyi doğal/garanti saymak
+
+### Örnek
+> Data analysis often challenges assumptions that we normally take for granted.
+> (Veri analizi çoğu zaman normalde sorgulamadan doğru kabul ettiğimiz varsayımları sarsar.)
+
+---
+
 ## tampering
 - **Okunuş:** /ˈtæm.pər.ɪŋ/ /ˈtæm.pɚ.ɪŋ/
 - **Tür:** isim / sıfat
@@ -29182,6 +29665,24 @@
 ### Örnek
 > Cryptographic digital signatures protect the firmware update image against unauthorized third-party tampering.
 > (Kriptografik dijital imzalar, aygıt yazılımı güncelleme imajını yetkisiz üçüncü şahıs müdahalelerine ve kurcalamalara karşı korur.)
+
+---
+
+## tandem
+- **Okunuş:** /ˈtæn.dəm/
+- **Tür:** isim / sıfat
+
+### Anlamlar
+- **İsim:** iki kişilik bisiklet; arka arkaya veya eş güdümlü çalışma düzeni (*ride a tandem* — iki kişilik bisiklete binmek)
+- **Sıfat:** eş zamanlı, ikili, birbirine bağlı (*tandem skydive* — ikili paraşüt atlayışı)
+
+### Kalıplar
+- **in tandem (with):** (... ile) birlikte, eş güdümlü olarak
+- **work in tandem:** uyum içinde / yan yana çalışmak
+
+### Örnek
+> The design and engineering teams worked in tandem to ship the accessibility overhaul ahead of schedule.
+> (Tasarım ve mühendislik ekipleri, erişilebilirlik yenilemesini planlanandan önce yayımlamak için eş güdümlü çalıştı.)
 
 ---
 
@@ -29901,6 +30402,22 @@
 - **toss and turn:** Yatakta dönüp durmak
 - **toss one's head:** Başını silkmek
 - **coin toss:** Yazı tura atışı
+
+---
+
+## toss-up
+- **Okunuş:** /ˈtɒs ʌp/ (UK) · /ˈtɑːs ʌp/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** yazı tura gibi yarı yarıya belirsiz durum (*it's a toss-up between the two* — ikisi arasında yarı yarıya belirsiz)
+
+### Kalıplar
+- **be a toss-up between A and B:** A ile B arasında kararsız / 50-50 olmak
+
+### Örnek
+> Between Go and Rust for this small CLI tool, it's honestly a toss-up.
+> (Bu küçük CLI aracı için Go ile Rust arasında kalmak gerçekten yarı yarıya bir tercih.)
 
 ---
 
@@ -31435,7 +31952,7 @@
 ---
 
 ## viscous
-- **Okunuş:** —
+- **Okunuş:** /ˈvɪs.kəs/
 - **Tür:** sıfat
 
 ### Anlamlar
@@ -31525,7 +32042,7 @@
 ---
 
 ## vividly
-- **Okunuş:** —
+- **Okunuş:** /ˈvɪvɪdli/
 - **Tür:** zarf
 
 ### Anlamlar
@@ -31552,6 +32069,23 @@
 ### Örnek
 > Extreme market volatility caused many retail investors to hesitate before purchasing tech equities.
 > (Piyasadaki aşırı oynaklık ve dalgalanma, birçok bireysel yatırımcının teknoloji hisseleri almadan önce tereddüt etmesine neden oldu.)
+
+---
+
+## volition
+- **Okunuş:** /vəˈlɪʃ.ən/ (UK) · /voʊˈlɪʃ.ən/ (US)
+- **Tür:** isim
+
+### Anlamlar
+- **İsim:** irade, kendi isteği / seçimi, istem gücü (*act of one's own volition* — kendi iradesiyle hareket etmek)
+
+### Kalıplar
+- **of one's own volition:** kendi isteğiyle, kendi rızasıyla
+- **free volition:** özgür irade
+
+### Örnek
+> She left the corporate role of her own volition to focus entirely on open-source systems research.
+> (Tamamen açık kaynak sistem araştırmalarına odaklanmak için kurumsal görevinden kendi isteğiyle ayrıldı.)
 
 ---
 
@@ -32112,6 +32646,22 @@
 
 ---
 
+## without further ado
+- **Okunuş:** /wɪˈðaʊt ˈfɜːðər əˈduː/ (UK) · /wɪˈðaʊt ˈfɜːrðər əˈduː/ (US)
+- **Tür:** deyim
+
+### Anlamlar
+- **Deyim:** lafı daha fazla uzatmadan (*without further ado, let's begin* — lafı daha fazla uzatmadan başlayalım)
+
+### Kalıplar
+- **without further ado, let's dive in:** lafı uzatmadan konuya girelim
+
+### Örnek
+> Without further ado, let's walk through the benchmark results.
+> (Lafı daha fazla uzatmadan benchmark sonuçlarına geçelim.)
+
+---
+
 ## wonders
 - **Okunuş:** /ˈwʌndəz/
 - **Tür:** isim (çoğul) / fiil
@@ -32162,7 +32712,7 @@
 ---
 
 ## worsens
-- **Okunuş:** —
+- **Okunuş:** /ˈwɜː(r)sən/
 - **Tür:** fiil (worsen, 3. tekil)
 
 ### Anlamlar
