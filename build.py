@@ -308,7 +308,9 @@ def build_html(entries: list[dict], chunks: list[dict] | None = None) -> str:
 </script>
 <style>
   /* Warm Editorial Lexicon — Dark Theme (Default) */
-  :root {{
+  :root,
+  .dark {{
+    color-scheme: dark;
     --bg: #161311;
     --surface-lowest: #100E0C;
     --surface-low: #1E1B19;
@@ -317,11 +319,11 @@ def build_html(entries: list[dict], chunks: list[dict] | None = None) -> str:
     --surface-highest: #383432;
     --fg: #E9E1DD;
     --fg-variant: #D3C4B7;
-    --outline: #9C8E83;
+    --outline: #B0A296;
     --border: #50453B;
     --border-soft: rgba(80, 69, 59, 0.58);
     --primary: #EEBD8E;
-    --on-primary: #472A06;
+    --on-primary: #3A2204;
     --primary-hover: #C89B6E;
     --primary-border: rgba(238, 189, 142, 0.42);
     --primary-soft: rgba(238, 189, 142, 0.14);
@@ -335,6 +337,7 @@ def build_html(entries: list[dict], chunks: list[dict] | None = None) -> str:
 
   /* Warm Editorial Lexicon — Light Theme (Paper / Ivory + Deep Ink + Warm Bronze) */
   [data-theme="light"] {{
+    color-scheme: light;
     --bg: #FFF8F5;
     --surface-lowest: #FFFFFF;
     --surface-low: #FAF2EE;
@@ -343,7 +346,7 @@ def build_html(entries: list[dict], chunks: list[dict] | None = None) -> str:
     --surface-highest: #E4DAD4;
     --fg: #1E1B19;
     --fg-variant: #50453B;
-    --outline: #82756A;
+    --outline: #6B5E53;
     --border: #D3C4B7;
     --border-soft: rgba(211, 196, 183, 0.72);
     --primary: #7C5730;
@@ -356,7 +359,19 @@ def build_html(entries: list[dict], chunks: list[dict] | None = None) -> str:
   }}
 
   * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  html, body {{ height: 100%; }}
+  html, body {{ height: 100%; overflow-x: clip; }}
+  a:focus-visible, button:focus-visible, input:focus-visible {{
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }}
+  button:active:not(:disabled) {{ transform: translateY(1px); }}
+  button:disabled, button[aria-disabled="true"], input:disabled {{
+    opacity: 0.48;
+    cursor: not-allowed;
+  }}
+  @media (prefers-reduced-motion: reduce) {{
+    *, *::before, *::after {{ animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }}
+  }}
   body {{
     font-family: var(--sans);
     background: var(--bg);
@@ -676,7 +691,7 @@ def build_html(entries: list[dict], chunks: list[dict] | None = None) -> str:
     font-size: 14px;
     color: var(--primary);
   }}
-  .meta-sep {{ color: var(--border); }}
+  .meta-sep {{ color: var(--outline); }}
   .pos {{
     padding: 2px 10px;
     border-radius: 4px;
@@ -1165,7 +1180,7 @@ def build_html(entries: list[dict], chunks: list[dict] | None = None) -> str:
 
       <div class="search-wrap">
         <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        <input id="search" type="search" placeholder="Kelime veya anlam ara..." autocomplete="off" autofocus>
+        <input id="search" type="search" placeholder="Kelime veya anlam ara" aria-label="Kelime veya anlam ara" autocomplete="off" autofocus>
       </div>
 
       <div class="sidebar-meta">
@@ -1450,7 +1465,7 @@ function renderChunks() {{
       <div class="chunk-card">
         <div style="color:var(--outline);font-size:12px;font-family:var(--mono);">#${{chunkIdx + 1}} / ${{list.length}} · Durum: <strong style="color:var(--primary)">${{esc(cur.s)}}</strong></div>
         <div style="font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.35;">${{esc(cur.m)}}</div>
-        <input id="chkInput" class="chunk-input" type="text" placeholder="Bu kalıpla kendi İngilizce cümleni yaz...">
+        <input id="chkInput" class="chunk-input" type="text" placeholder="Bu kalıpla kendi İngilizce cümleni yaz" aria-label="Bu kalıpla kendi İngilizce cümleni yaz">
         <div id="chkHints" style="font-size:13px;color:var(--primary);"></div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button class="btn-primary" id="chkReveal" type="button">${{chunkRevealed ? "Gizle" : "Kalıbı Göster"}}</button>
